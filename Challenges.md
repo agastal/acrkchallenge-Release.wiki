@@ -5,7 +5,7 @@
 ACR Challenge has three kinds of events:
 
 - **Time attack**: always open. Every stage, car, conditions and direction has its board, and
-  every run you drive counts by itself. Nothing to do in the app.
+  every run you drive counts, as long as acrk-tray is recording (below).
 - **Weekly**: one stage in a time window.
 - **Multi-stage**: several stages, each with its own window, sometimes to be driven in order
   or with the car of the first stage.
@@ -13,6 +13,21 @@ ACR Challenge has three kinds of events:
 A weekly or multi-stage event can count **every run** in the window, or give a limited number
 of **attempts** (one-shot, or best of N). With limited attempts you have to **arm** the
 attempt in the app before driving: that is what the Challenges window is for.
+
+## Time attack
+
+Nothing to arm and nothing to choose in the Challenges window: what counts is that acrk-tray **is
+recording** while you drive.
+
+1. Before driving, click the app's icon and choose **Start session**, or press its shortcut
+   (Ctrl+Shift+F9 by default). The icon turns amber, then red once the game is found.
+2. Drive as many stages as you like: every finished stage reaches the site with its time, and your
+   best on each combination of stage, car, conditions and direction goes on its board.
+3. When you are done, **Stop session** (Ctrl+Shift+F10 by default), or leave it on.
+
+Without a session on, the runs you drive are not sent. The same goes for a weekly or multi-stage
+event that counts every run. Arming an attempt (below) starts the recording by itself and stops it
+when the attempt ends; for everything else you start it yourself.
 
 ![Challenges window](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/challenges-en.png)
 

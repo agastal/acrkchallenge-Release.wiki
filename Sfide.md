@@ -5,7 +5,7 @@
 ACR Challenge ha tre tipi di eventi:
 
 - **Time attack**: sempre aperto. Ogni prova, auto, condizione e direzione ha la sua classifica,
-  e ogni prova che guidi conta da sola. Nell'app non c'è niente da fare.
+  e ogni prova che guidi conta, purché acrk-tray stia registrando (sotto).
 - **Weekly**: una prova in una finestra di tempo.
 - **Multi-prova**: più prove, ognuna con la sua finestra, a volte da guidare in ordine o con
   l'auto della prima prova.
@@ -13,6 +13,21 @@ ACR Challenge ha tre tipi di eventi:
 Una weekly o un evento multi-prova può contare **ogni prova** nella finestra, oppure dare un
 numero limitato di **tentativi** (uno solo, o il migliore di N). Con i tentativi limitati devi
 **armare** il tentativo nell'app prima di guidare: a questo serve la finestra Sfide.
+
+## Time attack
+
+Niente da armare e niente da scegliere nella finestra Sfide: quello che conta è che acrk-tray **stia
+registrando** mentre guidi.
+
+1. Prima di guidare fai clic sull'icona dell'app e scegli **Avvia sessione**, oppure premi la sua
+   scorciatoia (Ctrl+Maiusc+F9 di serie). L'icona diventa ambra, poi rossa quando il gioco è trovato.
+2. Guida tutte le prove che vuoi: ogni prova conclusa arriva al sito con il suo tempo, e il tuo
+   migliore su ogni combinazione di prova, auto, condizioni e direzione entra nella sua classifica.
+3. Quando hai finito, **Ferma sessione** (Ctrl+Maiusc+F10 di serie), oppure lasciala attiva.
+
+Senza una sessione attiva le prove che guidi non vengono inviate. Vale lo stesso per una weekly o un
+evento multi-prova che conta ogni prova. Armare un tentativo (sotto) avvia la registrazione da solo e
+la ferma quando il tentativo finisce; per tutto il resto la avvii tu.
 
 ![Finestra Sfide](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/challenges-it.png)
 
