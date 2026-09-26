@@ -1,0 +1,39 @@
+# Troubleshooting
+
+*[Italiano](Risoluzione-dei-problemi)*
+
+**I cannot find the dot.** Windows hides new icons under the `^` arrow next to the clock:
+drag the dot onto the taskbar. Starting the app a second time says *Already running*.
+
+**SmartScreen blocks the setup.** The setup is not code-signed: **More info**, then **Run
+anyway**. Compare the file with `SHA256SUMS.txt` if in doubt
+([Installation](Installation#checking-the-download)).
+
+**I see no notifications while driving.** Windows holds them back while a game runs full
+screen (automatic *Do not disturb*). They are in the notification centre afterwards; the
+shortcuts play sounds meanwhile.
+
+**The menu says "Connect to the site..." again.** The site no longer accepts this PC, or the
+connection was never approved. Connect again and ask the organiser to approve the code.
+
+**A time did not arrive.**
+- The game writes the result 15-20 seconds after the finish: wait before closing the game or
+  stopping the recording.
+- Was the app connected and recording (red dot)? Arming a challenge starts the recording; the
+  time attack needs a session started by hand or with the shortcut.
+- Without a network, results wait in `%LOCALAPPDATA%\acrk-tray\outbox` and go out later.
+- *waiting for the stage to be added*: the organiser has to add that stage or car to the site.
+
+**My attempt was retired for the wrong stage, car or conditions.** The site compares the run
+with the challenge after the finish. Check stage, car and weather on the game's session screen
+before driving. If the app got it wrong, ask the organiser: they can give the attempt back.
+
+**A shortcut does not work.** Another program holds that combination (graphics driver panels
+often take Ctrl+Alt+F-keys): pick another one in *Settings*.
+
+**The screenshot is black.** The game is in exclusive full screen: switch it to borderless
+window mode.
+
+**Reporting a problem.** Open an [issue](https://github.com/agastal/acrkchallenge-Release/issues)
+with the app version (from the menu) and, if you can, the `events.log` of the session
+(*Open sessions folder*, the folder with the date and time of the session).

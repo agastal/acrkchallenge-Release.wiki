@@ -1,0 +1,70 @@
+# Challenges
+
+*[Italiano](Sfide)*
+
+ACR Challenge has three kinds of events:
+
+- **Time attack**: always open. Every stage, car, conditions and direction has its board, and
+  every run you drive counts by itself. Nothing to do in the app.
+- **Weekly**: one stage in a time window.
+- **Multi-stage**: several stages, each with its own window, sometimes to be driven in order
+  or with the car of the first stage.
+
+A weekly or multi-stage event can count **every run** in the window, or give a limited number
+of **attempts** (one-shot, or best of N). With limited attempts you have to **arm** the
+attempt in the app before driving: that is what the Challenges window is for.
+
+![Challenges window](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/challenges-en.png)
+
+## The window
+
+Open it from the dot's menu: **Challenges...** (it needs the app to be
+[connected](Connecting-to-the-site)). Each card is one stage:
+
+- the event on top, the stage below (`SS2` in a multi-stage event);
+- conditions, cars allowed, closing date and attempts;
+- the status on the right:
+
+| Status | Meaning |
+| --- | --- |
+| **Ready** | you can arm an attempt |
+| **Armed** / **Running** | your attempt is armed / you are driving it |
+| **Done** | you finished it |
+| **Retired** | the attempt ended without a valid finish |
+| **No attempts left** | all attempts used |
+| **Every run counts** | nothing to arm: your best run in the window counts |
+| **Not open yet** / **Closed** | outside the stage's window |
+| **Close the previous stage first** | a multi-stage event to be driven in order |
+
+The box under the list gives the rule of the selected stage. **Refresh** reloads the list.
+
+## Driving an attempt
+
+1. Select a **Ready** stage and press **Start my attempt** (or double-click it).
+2. Confirm. The warning is explicit on purpose: with one attempt, a restart is a retirement.
+3. The app arms the attempt on the site, starts recording if it was not on, and shows
+   *Attempt armed: drive the stage now, without restarting*.
+4. In the game, load **that stage with an allowed car and the challenge's conditions**, and
+   drive it to the finish.
+5. After the finish (about 20 seconds, the time the game takes to save) a notification says
+   *Attempt closed* with the time that counts.
+
+An armed attempt you have not started yet can be given up with **Cancel attempt**.
+
+## What retires an attempt
+
+| Reason | When |
+| --- | --- |
+| restart mid-stage | you restarted the stage |
+| left the stage | you went back to the menu, or stopped the recording, before the finish |
+| wrong stage / conditions / car | the run does not match the challenge |
+| car changed since the first stage | a multi-stage event that binds the car of SS1 |
+| time limit reached | a started attempt with no result after 45 minutes |
+
+A pause is not a retirement. An armed attempt nobody starts lapses after 6 hours or when the
+stage closes. The organiser can give an attempt back if something went wrong on the app's
+side.
+
+The game shows stage and car names in your language, so the app cannot yet warn you *before*
+the start that the stage or the car is not the challenge's: the site retires the attempt after
+the run. Check them on the game's session screen before you drive.

@@ -1,0 +1,43 @@
+# Risoluzione dei problemi
+
+*[English](Troubleshooting)*
+
+**Non trovo il pallino.** Windows nasconde le nuove icone sotto la freccia `^` accanto
+all'orologio: trascina il pallino sulla barra delle applicazioni. Avviare l'app una seconda
+volta dice *Già in esecuzione*.
+
+**SmartScreen blocca il setup.** Il setup non ha una firma digitale: **Ulteriori
+informazioni**, poi **Esegui comunque**. Nel dubbio confronta il file con `SHA256SUMS.txt`
+([Installazione](Installazione#verificare-il-download)).
+
+**Non vedo le notifiche mentre guido.** Windows le trattiene mentre un gioco è a schermo intero
+(*Non disturbare* automatico). Le trovi dopo nel centro notifiche; intanto le scorciatoie
+emettono suoni.
+
+**Il menu dice di nuovo "Collega al sito...".** Il sito non accetta più questo PC, oppure il
+collegamento non è mai stato approvato. Collega di nuovo e chiedi all'organizzatore di approvare
+il codice.
+
+**Un tempo non è arrivato.**
+- Il gioco scrive il risultato 15-20 secondi dopo l'arrivo: aspetta prima di chiudere il gioco o
+  fermare la registrazione.
+- L'app era collegata e in registrazione (pallino rosso)? Armare una sfida avvia la
+  registrazione; per il time attack serve una sessione avviata a mano o con la scorciatoia.
+- Senza rete i risultati aspettano in `%LOCALAPPDATA%\acrk-tray\outbox` e partono dopo.
+- *in attesa che la prova sia aggiunta*: l'organizzatore deve aggiungere al sito quella prova o
+  quell'auto.
+
+**Il tentativo è stato ritirato per prova, auto o condizioni sbagliate.** Il sito confronta la
+prova con la sfida dopo l'arrivo. Controlla prova, auto e meteo nella schermata della sessione
+del gioco prima di partire. Se ha sbagliato l'app, chiedi all'organizzatore: può restituire il
+tentativo.
+
+**Una scorciatoia non funziona.** Un altro programma usa quella combinazione (i pannelli dei
+driver grafici prendono spesso Ctrl+Alt+tasti F): scegline un'altra nelle *Impostazioni*.
+
+**Lo screenshot è nero.** Il gioco è a schermo intero esclusivo: passa alla modalità finestra
+senza bordi.
+
+**Segnalare un problema.** Apri una [issue](https://github.com/agastal/acrkchallenge-Release/issues)
+con la versione dell'app (dal menu) e, se puoi, l'`events.log` della sessione (*Apri la cartella
+delle sessioni*, la cartella con data e ora della sessione).

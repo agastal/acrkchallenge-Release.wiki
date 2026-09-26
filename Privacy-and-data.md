@@ -1,0 +1,62 @@
+# Privacy and data
+
+*[Italiano](Privacy-e-dati)*
+
+**acrk-tray does not collect personal data.** It asks for no e-mail, account or password, reads
+nothing about your PC (computer name, Windows user, hardware) and does not track how you use
+it. The setup shows this page before installing.
+
+## What is sent to the site
+
+Nothing, until you [connect the app](Connecting-to-the-site). After that, only:
+
+| Data | When | Why |
+| --- | --- | --- |
+| the driver name you choose | when connecting | the name on the leaderboards: a nickname is fine |
+| time, penalty, stage, car, weather, time of day, date of the run, app version | after each finished stage | the leaderboards and the challenges |
+| screenshot of the game's session screen | when a stage loads | checking the setup of the run (below) |
+| arming, start, restart or quit of a challenge attempt | during an attempt | the rules of the challenge |
+
+The site (ACR Challenge, hosted on Cloudflare) does not record IP addresses. Times and driver
+names are public on the leaderboards.
+
+## Automatic screenshots
+
+The game does not always save the weather of a run: it keeps it only for your best time with
+that car on that stage. So, when you start a stage from the game's **session screen** (the one
+showing stage, car, forecast weather and time of day, before the stage loads), acrk-tray takes
+a picture of that screen and sends it with the runs of that stage. The organiser uses it to
+check stage, car, weather and time of day.
+
+- It captures **only the Assetto Corsa Rally window**, and only while the game is in front.
+  Never the desktop, other programs or other screens.
+- It shows what the game shows at that moment, **your in-game profile name included** if the
+  game displays it there.
+- It is a JPEG of about 150 KB, 1600 pixels wide.
+- **Only the organiser sees it**, in the site's console. It does not appear on public pages.
+- A copy stays in the session folder on your PC.
+
+In exclusive full screen the capture may come out black; borderless window mode avoids it.
+
+## What stays on your PC
+
+| Data | Where | Leaves the PC? |
+| --- | --- | --- |
+| settings (driver name, language, shortcuts) | `%LOCALAPPDATA%\acrk-tray\config.ini` | no |
+| connection key, protected with Windows DPAPI (readable only by your Windows account) | `%LOCALAPPDATA%\acrk-tray\account.ini` | no: the site keeps only a fingerprint of it |
+| results waiting to be sent | `%LOCALAPPDATA%\acrk-tray\outbox` | yes, as listed above |
+| recorded sessions: telemetry, copies of the game's save file, screenshots, a log | `%TEMP%\acr-sessions` | no, apart from the results and screenshots listed above |
+
+**Open sessions folder** in the menu opens it. You can delete it at any time.
+Uninstalling offers to delete both folders.
+
+## Update check
+
+Once a day, starting 20 seconds after the app starts, acrk-tray asks GitHub
+(`api.github.com`) for the latest release of this repository. The request carries nothing
+about you; GitHub sees it as any web request. When there is a newer version the app tells
+you, and you decide whether to install it. See [Updates](Updates).
+
+## Questions
+
+Open an [issue](https://github.com/agastal/acrkchallenge-Release/issues) in this repository.

@@ -1,0 +1,64 @@
+# Privacy e dati
+
+*[English](Privacy-and-data)*
+
+**acrk-tray non raccoglie dati personali.** Non chiede e-mail, account o password, non legge
+niente sul tuo PC (nome del computer, utente Windows, hardware) e non traccia come lo usi. Il
+setup mostra questa pagina prima dell'installazione.
+
+## Cosa viene inviato al sito
+
+Niente, finché non [colleghi l'app](Collegamento-al-sito). Dopo, soltanto:
+
+| Dato | Quando | Perché |
+| --- | --- | --- |
+| il nome pilota che scegli | al collegamento | il nome nelle classifiche: va bene un soprannome |
+| tempo, penalità, prova, auto, meteo, ora del giorno, data della prova, versione dell'app | dopo ogni prova conclusa | le classifiche e le sfide |
+| screenshot della schermata della sessione del gioco | quando si carica una prova | verificare la configurazione della prova (sotto) |
+| armamento, partenza, riavvio o uscita di un tentativo | durante un tentativo | le regole della sfida |
+
+Il sito (ACR Challenge, ospitato su Cloudflare) non registra indirizzi IP. Tempi e nomi pilota
+sono pubblici nelle classifiche.
+
+## Screenshot automatici
+
+Il gioco non salva sempre il meteo di una prova: lo tiene solo per il tuo miglior tempo con
+quell'auto su quella prova. Per questo, quando avvii una prova dalla **schermata della
+sessione** del gioco ("Prove libere", con prova, auto, meteo previsto e ora del giorno, prima
+del caricamento), acrk-tray cattura un'immagine di quella schermata e la invia insieme alle
+prove di quella speciale. L'organizzatore la usa per verificare prova, auto, meteo e ora del
+giorno.
+
+- Cattura **solo la finestra di Assetto Corsa Rally**, e solo mentre il gioco è in primo piano.
+  Mai il desktop, altri programmi o altri schermi.
+- Mostra quello che mostra il gioco in quel momento, **compreso il nome del tuo profilo di
+  gioco** se il gioco lo visualizza lì.
+- È un JPEG di circa 150 KB, largo 1600 pixel.
+- **La vede solo l'organizzatore**, nella console del sito. Non compare nelle pagine pubbliche.
+- Una copia resta nella cartella della sessione sul tuo PC.
+
+A schermo intero esclusivo la cattura può risultare nera; la modalità finestra senza bordi lo
+evita.
+
+## Cosa resta sul tuo PC
+
+| Dati | Dove | Lascia il PC? |
+| --- | --- | --- |
+| impostazioni (nome pilota, lingua, scorciatoie) | `%LOCALAPPDATA%\acrk-tray\config.ini` | no |
+| chiave di collegamento, protetta con Windows DPAPI (leggibile solo dal tuo account Windows) | `%LOCALAPPDATA%\acrk-tray\account.ini` | no: il sito ne tiene solo un'impronta |
+| risultati in attesa di invio | `%LOCALAPPDATA%\acrk-tray\outbox` | sì, come elencato sopra |
+| sessioni registrate: telemetria, copie del salvataggio del gioco, screenshot, un registro | `%TEMP%\acr-sessions` | no, a parte risultati e screenshot elencati sopra |
+
+**Apri la cartella delle sessioni** nel menu la apre. Puoi cancellarla quando vuoi. La
+disinstallazione propone di cancellare entrambe le cartelle.
+
+## Controllo aggiornamenti
+
+Una volta al giorno, a partire da 20 secondi dopo l'avvio, acrk-tray chiede a GitHub
+(`api.github.com`) l'ultima release di questo repository. La richiesta non contiene niente che
+ti riguardi; GitHub la vede come una qualsiasi richiesta web. Quando c'è una versione più
+recente l'app te lo dice, e decidi tu se installarla. Vedi [Aggiornamenti](Aggiornamenti).
+
+## Domande
+
+Apri una [issue](https://github.com/agastal/acrkchallenge-Release/issues) in questo repository.
