@@ -3,8 +3,6 @@
 acrk-tray sends your Assetto Corsa Rally stages to [ACR Challenge](https://ch.acrkhotlap.workers.dev).
 acrk-tray manda le tue prove di Assetto Corsa Rally ad [ACR Challenge](https://ch.acrkhotlap.workers.dev).
 
-![Challenges](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/challenges-en.png)
-
 | English | Italiano |
 | --- | --- |
 | [Installation](Installation) | [Installazione](Installazione) |
