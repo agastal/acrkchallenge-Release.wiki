@@ -57,6 +57,8 @@ The box under the list gives the rule of the selected stage. **Refresh** reloads
 
 1. Select a **Ready** stage and press **Start my attempt** (or double-click it).
 2. Confirm. The warning is explicit on purpose: with one attempt, a restart is a retirement.
+   With more than one, a restart retires this attempt and arms the next at once: the run that
+   starts after the restart counts as that one, and a notification says so.
 3. The app arms the attempt on the site, starts recording if it was not on, and shows
    *Attempt armed: drive the stage now, without restarting*.
 4. In the game, load **that stage with an allowed car and the challenge's conditions**, and

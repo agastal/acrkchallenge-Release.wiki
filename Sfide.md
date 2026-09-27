@@ -58,6 +58,8 @@ l'elenco.
 
 1. Seleziona una prova **Pronta** e premi **Avvia il mio tentativo** (o fai doppio clic).
 2. Conferma. L'avviso è esplicito apposta: con un solo tentativo un riavvio è un ritiro.
+   Con più tentativi, un riavvio ritira questo e arma subito il successivo: la prova che parte
+   dopo il riavvio conta come quello, e una notifica lo dice.
 3. L'app arma il tentativo sul sito, avvia la registrazione se non era attiva e mostra
    *Tentativo armato: fai la prova adesso, senza riavviare*.
 4. Nel gioco carica **quella prova, con un'auto ammessa e le condizioni della sfida**, e
