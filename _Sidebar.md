@@ -2,6 +2,7 @@
 
 **English**
 - [Installation](Installation)
+- [Requirements and resources](Requirements-and-resources)
 - [Connecting to the site](Connecting-to-the-site)
 - [Challenges](Challenges)
 - [Settings and shortcuts](Settings-and-shortcuts)
@@ -11,6 +12,7 @@
 
 **Italiano**
 - [Installazione](Installazione)
+- [Requisiti e risorse](Requisiti-e-risorse)
 - [Collegamento al sito](Collegamento-al-sito)
 - [Sfide](Sfide)
 - [Impostazioni e scorciatoie](Impostazioni-e-scorciatoie)

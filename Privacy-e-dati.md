@@ -47,7 +47,7 @@ evita.
 | impostazioni (nome pilota, lingua, scorciatoie) | `%LOCALAPPDATA%\acrk-tray\config.ini` | no |
 | chiave di collegamento, protetta con Windows DPAPI (leggibile solo dal tuo account Windows) | `%LOCALAPPDATA%\acrk-tray\account.ini` | no: il sito ne tiene solo un'impronta |
 | risultati in attesa di invio | `%LOCALAPPDATA%\acrk-tray\outbox` | sì, come elencato sopra |
-| sessioni registrate: telemetria, copie del salvataggio del gioco, screenshot, un registro | `%TEMP%\acr-sessions` | no, a parte risultati e screenshot elencati sopra |
+| sessioni registrate: telemetria, copie del salvataggio del gioco, screenshot, un registro; cancellate dall'app dopo 30 giorni o oltre 500 MB (dalla 0.6.2) | `%TEMP%\acr-sessions` | no, a parte risultati e screenshot elencati sopra |
 
 **Apri la cartella delle sessioni** nel menu la apre. Puoi cancellarla quando vuoi. La
 disinstallazione propone di cancellare entrambe le cartelle.

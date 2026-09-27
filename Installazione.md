@@ -9,6 +9,8 @@
   ("schermo intero in finestra"): a schermo intero esclusivo lo screenshot della schermata della
   sessione può risultare nero.
 
+Memoria, CPU, spazio su disco e rete: [Requisiti e risorse](Requisiti-e-risorse).
+
 ## Installare
 
 1. Scarica `acrk-tray-<versione>-setup.exe` dalla pagina

@@ -3,9 +3,18 @@
 acrk-tray sends your Assetto Corsa Rally stages to [ACRK Challenge](https://ch.acrkhotlap.workers.dev).
 acrk-tray manda le tue prove di Assetto Corsa Rally ad [ACRK Challenge](https://ch.acrkhotlap.workers.dev).
 
+> **No personal data.** acrk-tray asks for no e-mail, account or password, reads nothing about
+> your PC and tracks nothing: only the driver name you choose and the data of your runs reach the
+> site. [Privacy and data](Privacy-and-data)
+>
+> **Nessun dato personale.** acrk-tray non chiede e-mail, account o password, non legge niente
+> del tuo PC e non traccia niente: al sito arrivano solo il nome pilota che scegli e i dati delle
+> tue prove. [Privacy e dati](Privacy-e-dati)
+
 | English | Italiano |
 | --- | --- |
 | [Installation](Installation) | [Installazione](Installazione) |
+| [Requirements and resources](Requirements-and-resources) | [Requisiti e risorse](Requisiti-e-risorse) |
 | [Connecting to the site](Connecting-to-the-site) | [Collegamento al sito](Collegamento-al-sito) |
 | [Challenges](Challenges) | [Sfide](Sfide) |
 | [Settings and shortcuts](Settings-and-shortcuts) | [Impostazioni e scorciatoie](Impostazioni-e-scorciatoie) |

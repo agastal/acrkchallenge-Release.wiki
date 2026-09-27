@@ -9,6 +9,8 @@
   recommended: in exclusive full screen the screenshot of the session screen may come out
   black.
 
+Memory, CPU, disk space and network: [Requirements and resources](Requirements-and-resources).
+
 ## Install
 
 1. Download `acrk-tray-<version>-setup.exe` from the

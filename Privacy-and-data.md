@@ -45,7 +45,7 @@ In exclusive full screen the capture may come out black; borderless window mode 
 | settings (driver name, language, shortcuts) | `%LOCALAPPDATA%\acrk-tray\config.ini` | no |
 | connection key, protected with Windows DPAPI (readable only by your Windows account) | `%LOCALAPPDATA%\acrk-tray\account.ini` | no: the site keeps only a fingerprint of it |
 | results waiting to be sent | `%LOCALAPPDATA%\acrk-tray\outbox` | yes, as listed above |
-| recorded sessions: telemetry, copies of the game's save file, screenshots, a log | `%TEMP%\acr-sessions` | no, apart from the results and screenshots listed above |
+| recorded sessions: telemetry, copies of the game's save file, screenshots, a log; deleted by the app after 30 days or beyond 500 MB (from 0.6.2) | `%TEMP%\acr-sessions` | no, apart from the results and screenshots listed above |
 
 **Open sessions folder** in the menu opens it. You can delete it at any time.
 Uninstalling offers to delete both folders.
