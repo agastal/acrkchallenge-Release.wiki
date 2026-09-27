@@ -7,7 +7,7 @@ and no password: the organiser approves your PC once.
 
 1. Make sure your **driver name** is set (*Settings...*): it is the name the organiser sees and
    the one on the leaderboards.
-2. Click the dot and choose **Connect to the site...**.
+2. Click the app's icon and choose **Connect to the site...**.
 3. A notification shows a **code** (for example `ZC8-4HH`), and the menu reads *Waiting for
    approval (code)*. Tell the organiser the code, if they ask.
 4. When the organiser approves it, a notification says **Connected** and the menu reads
@@ -37,4 +37,5 @@ result from there and sends it. A notification tells the outcome:
 Without a network, results wait in a queue and go out as soon as the site is reachable.
 
 Windows holds notifications back while a game runs full screen: you find them afterwards in the
-notification centre.
+notification centre, and meanwhile each outcome has a sound (see
+[Settings and shortcuts](Settings-and-shortcuts#sounds)).

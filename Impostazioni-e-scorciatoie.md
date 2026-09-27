@@ -2,40 +2,54 @@
 
 *[English](Settings-and-shortcuts)*
 
-**Impostazioni...** nel menu del pallino contiene:
+**Impostazioni...** nel menu contiene:
 
 - **Nome pilota**: obbligatorio, al massimo 60 caratteri; il nome nelle classifiche.
 - **Lingua**: *Automatica* segue la lingua di Windows quando è italiano, inglese, francese,
   tedesco o spagnolo, altrimenti inglese. La finestra cambia appena la scegli (Annulla torna
   indietro).
-- **Schermata iniziale** all'avvio: attiva di serie.
-- **Scorciatoie**: tre tasti globali che funzionano con il gioco in primo piano.
+- **Mostra la schermata iniziale all'avvio**: attiva di serie.
+- **Avvia acrk-tray all'accesso a Windows**: l'app parte da sola, senza schermata iniziale.
+  L'opzione *Avvia con Windows* del setup imposta la stessa cosa; qui la cambi quando vuoi.
+- **Controlla una volta al giorno se ci sono nuove versioni**: attiva di serie. Spenta, l'app
+  non chiede niente a GitHub (vedi [Aggiornamenti](Aggiornamenti)).
+- **Scorciatoie**: due tasti globali che funzionano con il gioco in primo piano.
 
 | Comando | Predefinita |
 | --- | --- |
 | Avvia sessione | Ctrl+Maiusc+F9 |
 | Ferma sessione | Ctrl+Maiusc+F10 |
-| Aggiungi marcatore | Ctrl+Maiusc+F11 |
 
 - Fai clic su un campo e premi la nuova combinazione; **Cancella** la toglie, **Predefiniti**
-  ripristina tutte e tre. Un tasto premuto senza Ctrl o Alt diventa Ctrl+Alt+tasto.
+  ripristina entrambe. Un tasto premuto senza Ctrl o Alt diventa Ctrl+Alt+tasto.
 - La stessa combinazione per Avvia e Ferma la trasforma in un interruttore.
 - Una combinazione già usata da un altro programma viene rifiutata con un messaggio. Mentre
   acrk-tray è attivo, il gioco non riceve i tasti usati come scorciatoie.
-- Ogni scorciatoia emette un suono, visto che l'app non si vede: ascendente per l'avvio,
-  discendente per l'arresto, un bip breve per il marcatore, un tono basso quando il comando non
-  si può eseguire.
 
 Servono di rado: armare un tentativo di una sfida avvia la registrazione da solo, e la ferma
 quando il tentativo finisce. Una sessione avviata a mano resta attiva finché non la fermi, e
 ogni prova al suo interno arriva al time attack.
+
+## Suoni
+
+Mentre guidi l'app non si vede, e Windows trattiene le notifiche quando un gioco è a schermo
+intero: per questo quello che conta ha anche un suono.
+
+| Suono | Quando |
+| --- | --- |
+| due note in salita / in discesa | una sessione parte / si ferma (scorciatoia) |
+| un tono basso | una scorciatoia non può agire (già in registrazione, niente da fermare, manca il nome) |
+| una nota breve e acuta | un tempo è arrivato al sito |
+| tre note in salita | un tentativo di una sfida si è chiuso con un tempo valido |
+| due note in discesa | un tentativo è stato ritirato |
+| tre note uguali | avviso prima della partenza: la prova che si sta caricando non è quella della sfida |
 
 ## Il menu
 
 | Voce | Cosa fa |
 | --- | --- |
 | Scarica l'aggiornamento X.Y.Z... | solo quando esce una versione più recente: apre la sua pagina |
-| Avvia / Ferma sessione, Aggiungi marcatore | la registrazione (il marcatore segna il campione successivo, per la diagnosi) |
+| Avvia / Ferma sessione | la registrazione |
 | Collega al sito... / Collegato come ... | vedi [Collegamento al sito](Collegamento-al-sito) |
 | Sfide... | vedi [Sfide](Sfide) |
 | Impostazioni... | questa pagina |
@@ -43,4 +57,8 @@ ogni prova al suo interno arriva al time attack.
 | acrk-tray X.Y.Z | la versione che hai |
 | Esci | ferma l'eventuale registrazione e chiude l'app |
 
-Le impostazioni sono salvate in `%LOCALAPPDATA%\acrk-tray\config.ini`.
+L'icona nell'area di notifica è il cronometro dell'app in grigio quando è ferma, un pallino ambra
+in attesa del gioco, un pallino rosso durante la registrazione.
+
+Le impostazioni sono salvate in `%LOCALAPPDATA%\acrk-tray\config.ini`; l'avvio all'accesso è il
+valore `acrk-tray` in `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run`.

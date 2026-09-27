@@ -2,8 +2,8 @@
 
 *[English](Troubleshooting)*
 
-**Non trovo il pallino.** Windows nasconde le nuove icone sotto la freccia `^` accanto
-all'orologio: trascina il pallino sulla barra delle applicazioni. Avviare l'app una seconda
+**Non trovo l'icona.** Windows nasconde le nuove icone sotto la freccia `^` accanto
+all'orologio: trascina il cronometro grigio sulla barra delle applicazioni. Avviare l'app una seconda
 volta dice *Già in esecuzione*.
 
 **SmartScreen blocca il setup.** Il setup non ha una firma digitale: **Ulteriori
@@ -11,8 +11,8 @@ informazioni**, poi **Esegui comunque**. Nel dubbio confronta il file con `SHA25
 ([Installazione](Installazione#verificare-il-download)).
 
 **Non vedo le notifiche mentre guido.** Windows le trattiene mentre un gioco è a schermo intero
-(*Non disturbare* automatico). Le trovi dopo nel centro notifiche; intanto le scorciatoie
-emettono suoni.
+(*Non disturbare* automatico). Le trovi dopo nel centro notifiche; intanto l'app emette un
+suono per ogni esito (vedi [Impostazioni e scorciatoie](Impostazioni-e-scorciatoie#suoni)).
 
 **Il menu dice di nuovo "Collega al sito...".** Il sito non accetta più questo PC, oppure il
 collegamento non è mai stato approvato. Collega di nuovo e chiedi all'organizzatore di approvare

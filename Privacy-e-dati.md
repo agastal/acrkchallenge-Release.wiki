@@ -13,7 +13,7 @@ Niente, finché non [colleghi l'app](Collegamento-al-sito). Dopo, soltanto:
 | Dato | Quando | Perché |
 | --- | --- | --- |
 | il nome pilota che scegli | al collegamento | il nome nelle classifiche: va bene un soprannome |
-| tempo, penalità, prova, auto, meteo, ora del giorno, data della prova, versione dell'app | dopo ogni prova conclusa | le classifiche e le sfide |
+| tempo, tempi intermedi, penalità, prova, auto, meteo, ora del giorno, data della prova, versione dell'app | dopo ogni prova conclusa | le classifiche e le sfide |
 | screenshot della schermata della sessione del gioco | quando si carica una prova | verificare la configurazione della prova (sotto) |
 | armamento, partenza, riavvio o uscita di un tentativo | durante un tentativo | le regole della sfida |
 
@@ -57,7 +57,7 @@ disinstallazione propone di cancellare entrambe le cartelle.
 Una volta al giorno, a partire da 20 secondi dopo l'avvio, acrk-tray chiede a GitHub
 (`api.github.com`) l'ultima release di questo repository. La richiesta non contiene niente che
 ti riguardi; GitHub la vede come una qualsiasi richiesta web. Quando c'è una versione più
-recente l'app te lo dice, e decidi tu se installarla. Vedi [Aggiornamenti](Aggiornamenti).
+recente l'app te lo dice, e decidi tu se installarla. Il controllo si spegne nelle *Impostazioni*. Vedi [Aggiornamenti](Aggiornamenti).
 
 ## Domande
 

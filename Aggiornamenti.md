@@ -13,6 +13,10 @@ acrk-tray controlla da solo se ci sono nuove versioni e **non installa mai nient
   registrazione in corso viene fermata correttamente), la sostituisce e avvia quella nuova.
   Impostazioni, collegamento al sito e sessioni restano come sono.
 
+Il controllo si può spegnere nelle *Impostazioni* (**Controlla una volta al giorno se ci sono
+nuove versioni**); l'app allora non chiede niente a GitHub, e le nuove versioni le trovi nella
+pagina [Releases](https://github.com/agastal/acrkchallenge-Release/releases).
+
 Evita di aggiornare nel mezzo di un tentativo di una sfida: chiudere l'app mentre lo guidi
 vale come uscita dalla prova.
 

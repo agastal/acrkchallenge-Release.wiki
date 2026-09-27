@@ -33,7 +33,7 @@ when the attempt ends; for everything else you start it yourself.
 
 ## The window
 
-Open it from the dot's menu: **Challenges...** (it needs the app to be
+Open it from the app's menu: **Challenges...** (it needs the app to be
 [connected](Connecting-to-the-site)). Each card is one stage:
 
 - the event on top, the stage below (`SS2` in a multi-stage event);
@@ -74,12 +74,20 @@ An armed attempt you have not started yet can be given up with **Cancel attempt*
 | left the stage | you went back to the menu, or stopped the recording, before the finish |
 | wrong stage / conditions / car | the run does not match the challenge |
 | car changed since the first stage | a multi-stage event that binds the car of SS1 |
+| game closed | the game was closed before the finish |
 | time limit reached | a started attempt with no result after 45 minutes |
 
 A pause is not a retirement. An armed attempt nobody starts lapses after 6 hours or when the
 stage closes. The organiser can give an attempt back if something went wrong on the app's
 side.
 
-The game shows stage and car names in your language, so the app cannot yet warn you *before*
-the start that the stage or the car is not the challenge's: the site retires the attempt after
-the run. Check them on the game's session screen before you drive.
+## Warning before the start
+
+With an attempt armed, when a stage starts loading the app compares it with the challenge's. If
+it is clearly another stage, it plays three equal notes and shows *Check the stage*: go back to
+the menu **before the start** and load the right one. Leaving before the start costs nothing;
+once you drive it, the site retires the attempt as *wrong stage*.
+
+The check is on the stage's name only: the direction (normal or reverse) and the car cannot be
+told apart from what the game shows, since those words are in your language. The site still
+checks all of them after the run, so look at the game's session screen before you drive.

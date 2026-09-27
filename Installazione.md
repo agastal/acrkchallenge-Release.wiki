@@ -17,7 +17,8 @@
    il PC*: scegli **Ulteriori informazioni**, poi **Esegui comunque**.
 3. La prima pagina spiega cosa fa l'app con i tuoi dati (vedi [Privacy e dati](Privacy-e-dati)).
    Leggila e prosegui.
-4. Scegli se **avviare acrk-tray con Windows** (attivo di serie) e se vuoi un'icona sul desktop.
+4. Scegli se **avviare acrk-tray con Windows** (attivo di serie; lo cambi poi nelle Impostazioni)
+   e se vuoi un'icona sul desktop.
 5. Alla fine lascia spuntato **Avvia acrk-tray**.
 
 L'app viene installata in `%LOCALAPPDATA%\Programs\acrk-tray`, solo per il tuo utente Windows;
@@ -27,14 +28,15 @@ installate*.
 ## Primo avvio
 
 - Per qualche secondo compare una schermata iniziale (si può disattivare nelle Impostazioni).
-- Nell'area di notifica, accanto all'orologio, compare un pallino. Windows può nasconderlo sotto
+- Nell'area di notifica, accanto all'orologio, compare il cronometro dell'app. Windows può
+  nasconderlo sotto
   la freccia `^`: trascinalo sulla barra delle applicazioni per tenerlo in vista.
 - La prima volta si aprono da sole le **Impostazioni**: inserisci il tuo **nome pilota**, quello
   che compare nelle classifiche. Senza non si registra niente.
 
 Poi [collega l'app al sito](Collegamento-al-sito).
 
-Il colore del pallino indica lo stato: **grigio** fermo, **ambra** in attesa del gioco, **rosso**
+L'icona indica lo stato: il cronometro **grigio** fermo, un pallino **ambra** in attesa del gioco, un pallino **rosso**
 in registrazione.
 
 ## Disinstallare

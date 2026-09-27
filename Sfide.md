@@ -33,7 +33,7 @@ la ferma quando il tentativo finisce; per tutto il resto la avvii tu.
 
 ## La finestra
 
-Si apre dal menu del pallino: **Sfide...** (serve che l'app sia
+Si apre dal menu dell'app: **Sfide...** (serve che l'app sia
 [collegata](Collegamento-al-sito)). Ogni scheda è una prova:
 
 - l'evento in alto, la prova sotto (`SS2` in un evento multi-prova);
@@ -75,12 +75,21 @@ Un tentativo armato che non hai ancora iniziato si può abbandonare con **Annull
 | uscito dalla prova | sei tornato al menu, o hai fermato la registrazione, prima dell'arrivo |
 | prova / condizioni / auto sbagliate | la prova non corrisponde alla sfida |
 | auto cambiata rispetto alla prima speciale | un evento multi-prova che vincola l'auto della SS1 |
+| gioco chiuso | il gioco è stato chiuso prima dell'arrivo |
 | tempo massimo scaduto | un tentativo iniziato senza risultato dopo 45 minuti |
 
 Una pausa non è un ritiro. Un tentativo armato che nessuno inizia decade dopo 6 ore o alla
 chiusura della prova. L'organizzatore può restituire un tentativo se qualcosa è andato storto
 dal lato dell'app.
 
-Il gioco mostra i nomi di prove e auto nella tua lingua, quindi l'app non può ancora avvisarti
-*prima* della partenza che la prova o l'auto non sono quelle della sfida: il sito ritira il
-tentativo dopo la prova. Controllale nella schermata della sessione del gioco prima di partire.
+## Avviso prima della partenza
+
+Con un tentativo armato, quando una prova inizia a caricarsi l'app la confronta con quella della
+sfida. Se è chiaramente un'altra prova emette tre note uguali e mostra *Controlla la prova*: torna
+al menu **prima della partenza** e carica quella giusta. Uscire prima della partenza non costa
+niente; se la guidi, il sito ritira il tentativo come *prova sbagliata*.
+
+Il controllo riguarda solo il nome della prova: la direzione (normale o inversa) e l'auto non si
+distinguono da quello che mostra il gioco, perché quelle parole sono nella tua lingua. Il sito le
+controlla comunque tutte dopo la prova, quindi guarda la schermata della sessione prima di
+partire.

@@ -7,7 +7,7 @@ account né password: l'organizzatore approva il tuo PC una volta.
 
 1. Controlla di aver impostato il **nome pilota** (*Impostazioni...*): è il nome che vede
    l'organizzatore e quello nelle classifiche.
-2. Fai clic sul pallino e scegli **Collega al sito...**.
+2. Fai clic sull'icona dell'app e scegli **Collega al sito...**.
 3. Una notifica mostra un **codice** (per esempio `ZC8-4HH`) e il menu diventa *In attesa di
    approvazione (codice)*. Comunica il codice all'organizzatore, se te lo chiede.
 4. Quando l'organizzatore lo approva, una notifica dice **Collegato** e il menu diventa

@@ -2,16 +2,16 @@
 
 *[Italiano](Risoluzione-dei-problemi)*
 
-**I cannot find the dot.** Windows hides new icons under the `^` arrow next to the clock:
-drag the dot onto the taskbar. Starting the app a second time says *Already running*.
+**I cannot find the icon.** Windows hides new icons under the `^` arrow next to the clock:
+drag the grey stopwatch onto the taskbar. Starting the app a second time says *Already running*.
 
 **SmartScreen blocks the setup.** The setup is not code-signed: **More info**, then **Run
 anyway**. Compare the file with `SHA256SUMS.txt` if in doubt
 ([Installation](Installation#checking-the-download)).
 
 **I see no notifications while driving.** Windows holds them back while a game runs full
-screen (automatic *Do not disturb*). They are in the notification centre afterwards; the
-shortcuts play sounds meanwhile.
+screen (automatic *Do not disturb*). They are in the notification centre afterwards; meanwhile
+the app plays a sound for each outcome (see [Settings and shortcuts](Settings-and-shortcuts#sounds)).
 
 **The menu says "Connect to the site..." again.** The site no longer accepts this PC, or the
 connection was never approved. Connect again and ask the organiser to approve the code.

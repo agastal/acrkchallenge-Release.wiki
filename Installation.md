@@ -18,8 +18,8 @@
    choose **More info**, then **Run anyway**.
 3. The first page explains what the app does with your data (see
    [Privacy and data](Privacy-and-data)). Read it and continue.
-4. Choose whether acrk-tray should **start with Windows** (on by default) and whether you want
-   a desktop icon.
+4. Choose whether acrk-tray should **start with Windows** (on by default; you can change it
+   later in Settings) and whether you want a desktop icon.
 5. At the end, leave **Launch acrk-tray** ticked.
 
 The app goes to `%LOCALAPPDATA%\Programs\acrk-tray`, for your Windows user only; no
@@ -29,14 +29,15 @@ Installed apps*.
 ## First start
 
 - A splash shows for a few seconds (it can be turned off in Settings).
-- A dot appears in the notification area, next to the clock. Windows may hide it under the
+- The app's stopwatch appears in the notification area, next to the clock. Windows may hide it
+  under the
   `^` arrow: drag it onto the taskbar to keep it in sight.
 - The first time, **Settings** opens by itself: enter your **driver name**, the one shown on
   the leaderboards. Nothing is recorded without it.
 
 Then [connect the app to the site](Connecting-to-the-site).
 
-The dot's colour tells the state: **grey** idle, **amber** waiting for the game, **red**
+The icon tells the state: the **grey** stopwatch idle, an **amber** dot waiting for the game, a **red** dot
 recording.
 
 ## Uninstall

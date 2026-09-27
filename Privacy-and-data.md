@@ -13,7 +13,7 @@ Nothing, until you [connect the app](Connecting-to-the-site). After that, only:
 | Data | When | Why |
 | --- | --- | --- |
 | the driver name you choose | when connecting | the name on the leaderboards: a nickname is fine |
-| time, penalty, stage, car, weather, time of day, date of the run, app version | after each finished stage | the leaderboards and the challenges |
+| time, intermediate times, penalty, stage, car, weather, time of day, date of the run, app version | after each finished stage | the leaderboards and the challenges |
 | screenshot of the game's session screen | when a stage loads | checking the setup of the run (below) |
 | arming, start, restart or quit of a challenge attempt | during an attempt | the rules of the challenge |
 
@@ -55,7 +55,7 @@ Uninstalling offers to delete both folders.
 Once a day, starting 20 seconds after the app starts, acrk-tray asks GitHub
 (`api.github.com`) for the latest release of this repository. The request carries nothing
 about you; GitHub sees it as any web request. When there is a newer version the app tells
-you, and you decide whether to install it. See [Updates](Updates).
+you, and you decide whether to install it. *Settings* can turn the check off. See [Updates](Updates).
 
 ## Questions
 

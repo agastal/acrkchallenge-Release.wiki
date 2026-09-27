@@ -12,6 +12,10 @@ acrk-tray checks for new versions by itself and **never installs anything on its
   recording in progress is stopped cleanly), replaces it and starts the new one. Settings,
   connection to the site and sessions stay as they are.
 
+The check can be turned off in *Settings* (**Check for new versions once a day**); the app then
+asks GitHub nothing, and you find new versions on the
+[Releases](https://github.com/agastal/acrkchallenge-Release/releases) page.
+
 Avoid updating in the middle of a challenge attempt: closing the app while you drive it counts
 as leaving the stage.
 

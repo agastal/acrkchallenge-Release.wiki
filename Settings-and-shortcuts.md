@@ -2,39 +2,54 @@
 
 *[Italiano](Impostazioni-e-scorciatoie)*
 
-**Settings...** in the dot's menu holds:
+**Settings...** in the menu holds:
 
 - **Driver name**: required, 60 characters at most; the name on the leaderboards.
 - **Language**: *Automatic* follows the Windows display language when it is English, Italian,
   French, German or Spanish, English otherwise. The window switches as soon as you pick one
   (Cancel goes back).
-- **Splash** at start: on by default.
-- **Shortcuts**: three global keys that work while the game is in front.
+- **Show the splash screen at startup**: on by default.
+- **Start acrk-tray when I sign in to Windows**: the app starts by itself, quietly (no splash).
+  The setup's *Start with Windows* option sets the same thing; change it here at any time.
+- **Check for new versions once a day**: on by default. Off, the app asks GitHub nothing (see
+  [Updates](Updates)).
+- **Shortcuts**: two global keys that work while the game is in front.
 
 | Command | Default |
 | --- | --- |
 | Start session | Ctrl+Shift+F9 |
 | Stop session | Ctrl+Shift+F10 |
-| Add mark | Ctrl+Shift+F11 |
 
-- Click a field and press the new combination; **Clear** removes it, **Defaults** restores all
-  three. A key pressed without Ctrl or Alt becomes Ctrl+Alt+key.
+- Click a field and press the new combination; **Clear** removes it, **Defaults** restores both.
+  A key pressed without Ctrl or Alt becomes Ctrl+Alt+key.
 - The same combination for Start and Stop makes it a toggle.
 - A combination taken by another program is refused with a message. While acrk-tray runs, the
   game does not receive the keys used as shortcuts.
-- Each shortcut plays a sound, since the app is out of sight: rising for start, falling for
-  stop, a short beep for a mark, a low tone when the command cannot run.
 
 You rarely need them: arming a challenge attempt starts the recording by itself, and stops it
 when the attempt ends. A session started by hand stays on until you stop it, and every run in
 it reaches the time attack.
+
+## Sounds
+
+The app is out of sight while you drive, and Windows holds notifications back while a game is
+full screen, so what matters has a sound as well:
+
+| Sound | When |
+| --- | --- |
+| two notes going up / down | a session starts / stops (shortcut) |
+| one low tone | a shortcut cannot run (already recording, nothing to stop, no driver name) |
+| one short high note | a time reached the site |
+| three notes going up | a challenge attempt closed with a valid time |
+| two notes going down | an attempt was retired |
+| three equal notes | warning before the start: the stage loading is not the challenge's |
 
 ## The menu
 
 | Item | What it does |
 | --- | --- |
 | Download update X.Y.Z... | only when a newer version is out: opens its release page |
-| Start / Stop session, Add mark | the recording (the mark stamps the next sample, for debugging) |
+| Start / Stop session | the recording |
 | Connect to the site... / Connected as ... | see [Connecting to the site](Connecting-to-the-site) |
 | Challenges... | see [Challenges](Challenges) |
 | Settings... | this page |
@@ -42,4 +57,8 @@ it reaches the time attack.
 | acrk-tray X.Y.Z | the version you have |
 | Exit | stops any recording and closes the app |
 
-Settings are saved in `%LOCALAPPDATA%\acrk-tray\config.ini`.
+The icon in the notification area is the app's stopwatch in grey while idle, an amber dot while
+waiting for the game, a red dot while recording.
+
+Settings are saved in `%LOCALAPPDATA%\acrk-tray\config.ini`; the start at sign-in is the
+`acrk-tray` value under `HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run`.
