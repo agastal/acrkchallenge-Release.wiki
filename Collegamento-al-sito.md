@@ -2,7 +2,7 @@
 
 *[English](Connecting-to-the-site)*
 
-acrk-tray non invia niente finché non lo colleghi ad ACR Challenge. Il collegamento non richiede
+acrk-tray non invia niente finché non lo colleghi ad ACRK Challenge. Il collegamento non richiede
 account né password: l'organizzatore approva il tuo PC una volta.
 
 1. Controlla di aver impostato il **nome pilota** (*Impostazioni...*): è il nome che vede

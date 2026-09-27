@@ -2,7 +2,7 @@
 
 *[Italiano](Sfide)*
 
-ACR Challenge has three kinds of events:
+ACRK Challenge has three kinds of events:
 
 - **Time attack**: always open. Every stage, car, conditions and direction has its board, and
   every run you drive counts, as long as acrk-tray is recording (below).

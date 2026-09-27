@@ -2,7 +2,7 @@
 
 *[English](Challenges)*
 
-ACR Challenge ha tre tipi di eventi:
+ACRK Challenge ha tre tipi di eventi:
 
 - **Time attack**: sempre aperto. Ogni prova, auto, condizione e direzione ha la sua classifica,
   e ogni prova che guidi conta, purché acrk-tray stia registrando (sotto).

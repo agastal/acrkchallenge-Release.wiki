@@ -17,7 +17,7 @@ Niente, finché non [colleghi l'app](Collegamento-al-sito). Dopo, soltanto:
 | screenshot della schermata della sessione del gioco | quando si carica una prova | verificare la configurazione della prova (sotto) |
 | armamento, partenza, riavvio o uscita di un tentativo | durante un tentativo | le regole della sfida |
 
-Il sito (ACR Challenge, ospitato su Cloudflare) non registra indirizzi IP. Tempi e nomi pilota
+Il sito (ACRK Challenge, ospitato su Cloudflare) non registra indirizzi IP. Tempi e nomi pilota
 sono pubblici nelle classifiche.
 
 ## Screenshot automatici

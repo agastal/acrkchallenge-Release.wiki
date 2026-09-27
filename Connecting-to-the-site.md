@@ -2,7 +2,7 @@
 
 *[Italiano](Collegamento-al-sito)*
 
-acrk-tray sends nothing until you connect it to ACR Challenge. The connection needs no account
+acrk-tray sends nothing until you connect it to ACRK Challenge. The connection needs no account
 and no password: the organiser approves your PC once.
 
 1. Make sure your **driver name** is set (*Settings...*): it is the name the organiser sees and

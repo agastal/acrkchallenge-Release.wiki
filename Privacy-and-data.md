@@ -17,7 +17,7 @@ Nothing, until you [connect the app](Connecting-to-the-site). After that, only:
 | screenshot of the game's session screen | when a stage loads | checking the setup of the run (below) |
 | arming, start, restart or quit of a challenge attempt | during an attempt | the rules of the challenge |
 
-The site (ACR Challenge, hosted on Cloudflare) does not record IP addresses. Times and driver
+The site (ACRK Challenge, hosted on Cloudflare) does not record IP addresses. Times and driver
 names are public on the leaderboards.
 
 ## Automatic screenshots
