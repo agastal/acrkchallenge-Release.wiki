@@ -15,7 +15,7 @@ Memory, CPU, disk space and network: [Requirements and resources](Requirements-a
 
 1. Download `acrk-tray-<version>-setup.exe` from the
    [Releases](https://github.com/agastal/acrkchallenge-Release/releases) page. Only that page is
-   official.
+   official. If Edge or Chrome blocks the download, see [below](#if-the-browser-blocks-the-download).
 2. Run it. The setup is not code-signed, so SmartScreen may say *Windows protected your PC*:
    choose **More info**, then **Run anyway**.
 3. The first page explains what the app does with your data (see
@@ -27,6 +27,32 @@ Memory, CPU, disk space and network: [Requirements and resources](Requirements-a
 The app goes to `%LOCALAPPDATA%\Programs\acrk-tray`, for your Windows user only; no
 administrator rights are needed. It appears in the Start menu and in *Settings > Apps >
 Installed apps*.
+
+## If the browser blocks the download
+
+Edge and Chrome block executables without a digital signature that few people have downloaded,
+and the acrk-tray setup is one of them. It does not mean it holds a virus: the warning is about
+where the file *comes from*, not what is in it. To be sure, compare the file with
+`SHA256SUMS.txt` ([below](#checking-the-download)).
+
+**Microsoft Edge**
+
+1. Open the downloads: the icon at the top right, or **Ctrl+J**.
+2. Hover over the blocked file and click **…** (*More actions*), then **Keep**.
+3. In the window that opens, click **Show more**, then **Keep anyway**.
+
+**Google Chrome**
+
+1. Open the downloads: the icon at the top right, or **Ctrl+J**.
+2. On the blocked file, choose the option to keep it: depending on the Chrome version it is
+   **Keep**, **Download anyway** or **Download unverified file**. Confirm if asked.
+
+Then run it as in step 2 above (and get past SmartScreen the same way, if it shows up).
+
+If the warning speaks of a **virus** or a **threat** instead (Windows Defender, e.g.
+*Trojan:Win32/...*), do not force it: tell the organiser or open an
+[issue](https://github.com/agastal/acrkchallenge-Release/issues), so that the false positive is
+reported to Microsoft.
 
 ## First start
 

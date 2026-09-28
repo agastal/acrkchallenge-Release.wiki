@@ -6,6 +6,10 @@
 all'orologio: trascina il cronometro grigio sulla barra delle applicazioni. Avviare l'app una seconda
 volta dice *Già in esecuzione*.
 
+**Edge o Chrome bloccano il download.** Il setup non ha una firma digitale e lo scaricano in
+pochi: tienilo dalla lista dei download (Ctrl+J). I passaggi per i due browser sono in
+[Installazione](Installazione#se-il-browser-blocca-il-download).
+
 **SmartScreen blocca il setup.** Il setup non ha una firma digitale: **Ulteriori
 informazioni**, poi **Esegui comunque**. Nel dubbio confronta il file con `SHA256SUMS.txt`
 ([Installazione](Installazione#verificare-il-download)).

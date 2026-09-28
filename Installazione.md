@@ -15,6 +15,7 @@ Memoria, CPU, spazio su disco e rete: [Requisiti e risorse](Requisiti-e-risorse)
 
 1. Scarica `acrk-tray-<versione>-setup.exe` dalla pagina
    [Releases](https://github.com/agastal/acrkchallenge-Release/releases). È l'unica fonte ufficiale.
+   Se Edge o Chrome bloccano il download, vedi [sotto](#se-il-browser-blocca-il-download).
 2. Eseguilo. Il setup non ha una firma digitale, quindi SmartScreen può dire *Windows ha protetto
    il PC*: scegli **Ulteriori informazioni**, poi **Esegui comunque**.
 3. La prima pagina spiega cosa fa l'app con i tuoi dati (vedi [Privacy e dati](Privacy-e-dati)).
@@ -26,6 +27,33 @@ Memoria, CPU, spazio su disco e rete: [Requisiti e risorse](Requisiti-e-risorse)
 L'app viene installata in `%LOCALAPPDATA%\Programs\acrk-tray`, solo per il tuo utente Windows;
 non servono i diritti di amministratore. Compare nel menu Start e in *Impostazioni > App > App
 installate*.
+
+## Se il browser blocca il download
+
+Edge e Chrome bloccano gli eseguibili senza firma digitale che poche persone hanno scaricato, e
+il setup di acrk-tray è uno di questi. Non vuol dire che contenga un virus: è un avviso sulla
+*provenienza*, non sul contenuto. Se vuoi esserne sicuro, confronta il file con `SHA256SUMS.txt`
+([sotto](#verificare-il-download)).
+
+**Microsoft Edge**
+
+1. Apri i download: l'icona in alto a destra, oppure **Ctrl+J**.
+2. Passa con il mouse sul file bloccato e fai clic su **…** (*Altre azioni*), poi **Mantieni**.
+3. Nella finestra che si apre fai clic su **Mostra altro**, poi **Mantieni comunque**.
+
+**Google Chrome**
+
+1. Apri i download: l'icona in alto a destra, oppure **Ctrl+J**.
+2. Sul file bloccato scegli l'opzione per tenerlo: a seconda della versione di Chrome si chiama
+   **Mantieni**, **Scarica comunque** o **Scarica file non verificato**. Se chiede conferma,
+   conferma.
+
+Poi eseguilo come al punto 2 sopra (e, se compare, supera SmartScreen allo stesso modo).
+
+Se invece l'avviso parla di un **virus** o di una **minaccia** (Windows Defender, per esempio
+*Trojan:Win32/...*), non forzarlo: scrivi all'organizzatore o apri una
+[issue](https://github.com/agastal/acrkchallenge-Release/issues), così il falso positivo viene
+segnalato a Microsoft.
 
 ## Primo avvio
 

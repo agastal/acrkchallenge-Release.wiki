@@ -5,6 +5,10 @@
 **I cannot find the icon.** Windows hides new icons under the `^` arrow next to the clock:
 drag the grey stopwatch onto the taskbar. Starting the app a second time says *Already running*.
 
+**Edge or Chrome blocks the download.** The setup is not code-signed and few people download
+it: keep it from the downloads list (Ctrl+J). The steps for both browsers are in
+[Installation](Installation#if-the-browser-blocks-the-download).
+
 **SmartScreen blocks the setup.** The setup is not code-signed: **More info**, then **Run
 anyway**. Compare the file with `SHA256SUMS.txt` if in doubt
 ([Installation](Installation#checking-the-download)).
