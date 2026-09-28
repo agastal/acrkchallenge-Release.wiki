@@ -19,15 +19,22 @@ numero limitato di **tentativi** (uno solo, o il migliore di N). Con i tentativi
 Niente da armare e niente da scegliere nella finestra Sfide: quello che conta è che acrk-tray **stia
 registrando** mentre guidi.
 
-1. Prima di guidare fai clic sull'icona dell'app e scegli **Avvia sessione**, oppure premi la sua
-   scorciatoia (Ctrl+Maiusc+F9 di serie). L'icona diventa ambra, poi rossa quando il gioco è trovato.
+1. Prima di guidare fai clic sull'icona dell'app, oppure scegli **Avvia sessione** dal menu (clic
+   destro) o premi la scorciatoia (Ctrl+Maiusc+F9 di serie). L'icona diventa ambra, poi rossa
+   quando il gioco è trovato.
 2. Guida tutte le prove che vuoi: ogni prova conclusa arriva al sito con il suo tempo, e il tuo
    migliore su ogni combinazione di prova, auto, condizioni e direzione entra nella sua classifica.
-3. Quando hai finito, **Ferma sessione** (Ctrl+Maiusc+F10 di serie), oppure lasciala attiva.
+3. Quando hai finito, un altro clic sull'icona, **Ferma sessione** o Ctrl+Maiusc+F10, oppure
+   lasciala attiva.
+
+Per non doverci pensare, attiva *Registra da solo quando il gioco è aperto* in
+[Impostazioni](Impostazioni-e-scorciatoie): la registrazione parte quando apri il gioco e si ferma
+quando lo chiudi.
 
 Senza una sessione attiva le prove che guidi non vengono inviate. Vale lo stesso per una weekly o un
 evento multi-prova che conta ogni prova. Armare un tentativo (sotto) avvia la registrazione da solo e
-la ferma quando il tentativo finisce; per tutto il resto la avvii tu.
+la ferma quando il tentativo finisce, a meno che il gioco non sia aperto e la registrazione
+automatica attiva.
 
 ![Avviare e fermare una sessione dal menu dell'app](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/time-attack-it.png)
 

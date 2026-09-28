@@ -29,8 +29,8 @@ Misurato sulla versione 0.6.1 (Windows 11, Intel Core i7-14700KF).
 | Memoria (RAM) | circa 20 MB, di cui 3 MB suoi | uguale |
 | Thread | 5 | 6 |
 
-"A riposo" è l'app ferma nell'area di notifica; "in registrazione" è una sessione avviata dal
-menu o da un tentativo di una sfida. Mentre registra, l'app legge la memoria condivisa del gioco
+"A riposo" è l'app ferma nell'area di notifica; "in registrazione" è una sessione in corso:
+avviata a mano, da un tentativo di una sfida o, con la registrazione automatica, dall'apertura del gioco. Mentre registra, l'app legge la memoria condivisa del gioco
 quattro volte al secondo e il suo salvataggio quando il gioco lo riscrive: non rallenta il gioco
 e non scrive mai nei suoi file.
 

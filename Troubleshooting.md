@@ -24,8 +24,9 @@ connection was never approved. Connect again and ask the organiser to approve th
 **A time did not arrive.**
 - The game writes the result 15-20 seconds after the finish: wait before closing the game or
   stopping the recording.
-- Was the app connected and recording (red dot)? Arming a challenge starts the recording; the
-  time attack needs a session started by hand or with the shortcut.
+- Was the app connected and recording (red dot)? Arming a challenge starts
+  the recording; the time attack needs a session started by hand (a click on the icon or the
+  shortcut), or the automatic recording in Settings.
 - Without a network, results wait in `%LOCALAPPDATA%\acrk-tray\outbox` and go out later.
 - *waiting for the stage to be added*: the organiser has to add that stage or car to the site.
 

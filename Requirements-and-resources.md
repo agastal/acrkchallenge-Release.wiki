@@ -28,8 +28,8 @@ Measured on version 0.6.1 (Windows 11, Intel Core i7-14700KF).
 | Memory (RAM) | about 20 MB, of which 3 MB its own | the same |
 | Threads | 5 | 6 |
 
-"At rest" is the app sitting in the notification area; "recording" is a session started from
-the menu or by a challenge attempt. While recording, the app reads the game's shared memory
+"At rest" is the app sitting in the notification area; "recording" is a session on:
+started by hand, by a challenge attempt or, with the automatic recording, by the game opening. While recording, the app reads the game's shared memory
 four times a second and its save file when the game rewrites it: it never slows the game down,
 and it never writes into the game's files.
 

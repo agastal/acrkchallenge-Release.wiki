@@ -36,6 +36,9 @@ giorno.
 - È un JPEG di circa 150 KB, largo 1600 pixel.
 - **La vede solo l'organizzatore**, nella console del sito. Non compare nelle pagine pubbliche.
 - Una copia resta nella cartella della sessione sul tuo PC.
+- L'app osserva quella schermata finché è aperta, anche quando non registra, così una
+  registrazione avviata quando sei già nella prova ha comunque l'immagine. Finché non viene
+  inviata una prova, l'immagine resta nella memoria dell'app e non va da nessuna parte.
 
 A schermo intero esclusivo la cattura può risultare nera; la modalità finestra senza bordi lo
 evita.

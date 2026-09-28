@@ -13,6 +13,9 @@
   The setup's *Start with Windows* option sets the same thing; change it here at any time.
 - **Check for new versions once a day**: on by default. Off, the app asks GitHub nothing (see
   [Updates](Updates)).
+- **Record by itself while the game is open**: off by default. On, the recording starts when you open
+  Assetto Corsa Rally and stops when you close it. Stopped by hand with the game open, it starts
+  again the next time the game opens.
 - **Shortcuts**: two global keys that work while the game is in front.
 
 | Command | Default |
@@ -26,9 +29,10 @@
 - A combination taken by another program is refused with a message. While acrk-tray runs, the
   game does not receive the keys used as shortcuts.
 
-You rarely need them: arming a challenge attempt starts the recording by itself, and stops it
-when the attempt ends. A session started by hand stays on until you stop it, and every run in
-it reaches the time attack.
+You rarely need them: with the automatic recording there is nothing to start, and arming a
+challenge attempt starts the recording by itself (and stops it when the attempt ends, unless the
+game keeps it on). A session started by hand stays on until you stop it, and every run in it
+reaches the time attack.
 
 ## Sounds
 
@@ -37,7 +41,7 @@ full screen, so what matters has a sound as well:
 
 | Sound | When |
 | --- | --- |
-| two notes going up / down | a session starts / stops (shortcut) |
+| two notes going up / down | a session starts / stops (shortcut or a click on the icon) |
 | one low tone | a shortcut cannot run (already recording, nothing to stop, no driver name) |
 | one short high note | a time reached the site |
 | three notes going up | a challenge attempt closed with a valid time |
@@ -45,6 +49,9 @@ full screen, so what matters has a sound as well:
 | three equal notes | warning before the start: the stage loading is not the challenge's |
 
 ## The menu
+
+A **right click** on the icon opens the menu. A **left click** starts or stops the recording;
+with an attempt armed or on, it opens the menu instead, so as not to retire it by mistake.
 
 | Item | What it does |
 | --- | --- |

@@ -7,7 +7,7 @@ and no password: the organiser approves your PC once.
 
 1. Make sure your **driver name** is set (*Settings...*): it is the name the organiser sees and
    the one on the leaderboards.
-2. Click the app's icon and choose **Connect to the site...**.
+2. Right-click the app's icon and choose **Connect to the site...**.
 3. A notification shows a **code** (for example `ZC8-4HH`), and the menu reads *Waiting for
    approval (code)*. Tell the organiser the code, if they ask.
 4. When the organiser approves it, a notification says **Connected** and the menu reads

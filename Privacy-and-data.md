@@ -35,6 +35,9 @@ check stage, car, weather and time of day.
 - It is a JPEG of about 150 KB, 1600 pixels wide.
 - **Only the organiser sees it**, in the site's console. It does not appear on public pages.
 - A copy stays in the session folder on your PC.
+- The app watches for that screen while it is open, also when it is not recording, so that a
+  recording started once you are already in the stage still has the picture. Until a run is
+  sent the picture stays in the app's memory and goes nowhere.
 
 In exclusive full screen the capture may come out black; borderless window mode avoids it.
 

@@ -13,6 +13,9 @@
   L'opzione *Avvia con Windows* del setup imposta la stessa cosa; qui la cambi quando vuoi.
 - **Controlla una volta al giorno se ci sono nuove versioni**: attiva di serie. Spenta, l'app
   non chiede niente a GitHub (vedi [Aggiornamenti](Aggiornamenti)).
+- **Registra da solo quando il gioco è aperto**: spenta di serie. Accesa, la registrazione parte quando
+  apri Assetto Corsa Rally e si ferma quando lo chiudi. Se la fermi a mano con il gioco aperto,
+  riparte alla prossima apertura del gioco.
 - **Scorciatoie**: due tasti globali che funzionano con il gioco in primo piano.
 
 | Comando | Predefinita |
@@ -26,8 +29,9 @@
 - Una combinazione già usata da un altro programma viene rifiutata con un messaggio. Mentre
   acrk-tray è attivo, il gioco non riceve i tasti usati come scorciatoie.
 
-Servono di rado: armare un tentativo di una sfida avvia la registrazione da solo, e la ferma
-quando il tentativo finisce. Una sessione avviata a mano resta attiva finché non la fermi, e
+Servono di rado: con la registrazione automatica non c'è niente da avviare, e armare un
+tentativo di una sfida avvia la registrazione da solo (e la ferma quando il tentativo finisce, se
+il gioco non la tiene attiva). Una sessione avviata a mano resta attiva finché non la fermi, e
 ogni prova al suo interno arriva al time attack.
 
 ## Suoni
@@ -37,7 +41,7 @@ intero: per questo quello che conta ha anche un suono.
 
 | Suono | Quando |
 | --- | --- |
-| due note in salita / in discesa | una sessione parte / si ferma (scorciatoia) |
+| due note in salita / in discesa | una sessione parte / si ferma (scorciatoia o clic sull'icona) |
 | un tono basso | una scorciatoia non può agire (già in registrazione, niente da fermare, manca il nome) |
 | una nota breve e acuta | un tempo è arrivato al sito |
 | tre note in salita | un tentativo di una sfida si è chiuso con un tempo valido |
@@ -45,6 +49,9 @@ intero: per questo quello che conta ha anche un suono.
 | tre note uguali | avviso prima della partenza: la prova che si sta caricando non è quella della sfida |
 
 ## Il menu
+
+Il **clic destro** sull'icona apre il menu. Il **clic sinistro** avvia o ferma la registrazione;
+con un tentativo armato o in corso apre il menu, per non ritirarlo per sbaglio.
 
 | Voce | Cosa fa |
 | --- | --- |

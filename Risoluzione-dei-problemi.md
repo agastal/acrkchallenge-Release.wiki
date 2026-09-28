@@ -26,8 +26,9 @@ il codice.
 **Un tempo non è arrivato.**
 - Il gioco scrive il risultato 15-20 secondi dopo l'arrivo: aspetta prima di chiudere il gioco o
   fermare la registrazione.
-- L'app era collegata e in registrazione (pallino rosso)? Armare una sfida avvia la
-  registrazione; per il time attack serve una sessione avviata a mano o con la scorciatoia.
+- L'app era collegata e in registrazione (pallino rosso)? Armare una sfida
+  avvia la registrazione; per il time attack serve una sessione avviata a mano (clic sull'icona o
+  scorciatoia), oppure la registrazione automatica nelle Impostazioni.
 - Senza rete i risultati aspettano in `%LOCALAPPDATA%\acrk-tray\outbox` e partono dopo.
 - *in attesa che la prova sia aggiunta*: l'organizzatore deve aggiungere al sito quella prova o
   quell'auto.
