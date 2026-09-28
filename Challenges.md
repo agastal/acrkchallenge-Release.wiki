@@ -33,9 +33,9 @@ when the attempt ends; for everything else you start it yourself.
 
 ---
 
-![Challenges window](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/challenges-en.png)
+## Weekly and multi-stage
 
-## The window
+### The window
 
 Open it from the app's menu: **Challenges...** (it needs the app to be
 [connected](Connecting-to-the-site)). Each card is one stage:
@@ -55,9 +55,11 @@ Open it from the app's menu: **Challenges...** (it needs the app to be
 | **Not open yet** / **Closed** | outside the stage's window |
 | **Close the previous stage first** | a multi-stage event to be driven in order |
 
+![Challenges window](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/challenges-en.png)
+
 The box under the list gives the rule of the selected stage. **Refresh** reloads the list.
 
-## Driving an attempt
+### Driving an attempt
 
 1. Select a **Ready** stage and press **Start my attempt** (or double-click it).
 2. Confirm. The warning is explicit on purpose: with one attempt, a restart is a retirement.
@@ -72,7 +74,7 @@ The box under the list gives the rule of the selected stage. **Refresh** reloads
 
 An armed attempt you have not started yet can be given up with **Cancel attempt**.
 
-## What retires an attempt
+### What retires an attempt
 
 | Reason | When |
 | --- | --- |
@@ -87,7 +89,7 @@ A pause is not a retirement. An armed attempt nobody starts lapses after 6 hours
 stage closes. The organiser can give an attempt back if something went wrong on the app's
 side.
 
-## Warning before the start
+### Warning before the start
 
 With an attempt armed, when a stage starts loading the app compares it with the challenge's. If
 it is clearly another stage, it plays three equal notes and shows *Check the stage*: go back to

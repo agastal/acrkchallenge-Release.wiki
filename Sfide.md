@@ -33,9 +33,9 @@ la ferma quando il tentativo finisce; per tutto il resto la avvii tu.
 
 ---
 
-![Finestra Sfide](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/challenges-it.png)
+## Weekly e multi-prova
 
-## La finestra
+### La finestra
 
 Si apre dal menu dell'app: **Sfide...** (serve che l'app sia
 [collegata](Collegamento-al-sito)). Ogni scheda è una prova:
@@ -55,10 +55,12 @@ Si apre dal menu dell'app: **Sfide...** (serve che l'app sia
 | **Non ancora aperta** / **Chiusa** | fuori dalla finestra della prova |
 | **Chiudi prima la speciale precedente** | un evento multi-prova da guidare in ordine |
 
+![Finestra Sfide](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/challenges-it.png)
+
 Il riquadro sotto l'elenco riporta la regola della prova selezionata. **Aggiorna** ricarica
 l'elenco.
 
-## Guidare un tentativo
+### Guidare un tentativo
 
 1. Seleziona una prova **Pronta** e premi **Avvia il mio tentativo** (o fai doppio clic).
 2. Conferma. L'avviso è esplicito apposta: con un solo tentativo un riavvio è un ritiro.
@@ -73,7 +75,7 @@ l'elenco.
 
 Un tentativo armato che non hai ancora iniziato si può abbandonare con **Annulla tentativo**.
 
-## Cosa ritira un tentativo
+### Cosa ritira un tentativo
 
 | Motivo | Quando |
 | --- | --- |
@@ -88,7 +90,7 @@ Una pausa non è un ritiro. Un tentativo armato che nessuno inizia decade dopo 6
 chiusura della prova. L'organizzatore può restituire un tentativo se qualcosa è andato storto
 dal lato dell'app.
 
-## Avviso prima della partenza
+### Avviso prima della partenza
 
 Con un tentativo armato, quando una prova inizia a caricarsi l'app la confronta con quella della
 sfida. Se è chiaramente un'altra prova emette tre note uguali e mostra *Controlla la prova*: torna
