@@ -89,6 +89,14 @@ A pause is not a retirement. An armed attempt nobody starts lapses after 6 hours
 stage closes. The organiser can give an attempt back if something went wrong on the app's
 side.
 
+**In a multi-stage event** a retirement, or a stage that closes without your run, follows the
+event's rule, written on its page:
+
+- **back in with a penalty**: on that stage you get the time of the slowest driver who finished it,
+  plus the event's penalty (e.g. +5:00), and you stay in the overall standing. While the stage is
+  open that time can still grow;
+- **out of the rally**: you leave the overall standing and are listed last, with no position.
+
 ### Warning before the start
 
 With an attempt armed, when a stage starts loading the app compares it with the challenge's. If

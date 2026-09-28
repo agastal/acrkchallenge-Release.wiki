@@ -90,6 +90,14 @@ Una pausa non è un ritiro. Un tentativo armato che nessuno inizia decade dopo 6
 chiusura della prova. L'organizzatore può restituire un tentativo se qualcosa è andato storto
 dal lato dell'app.
 
+**In un evento multi-prova** un ritiro, o una speciale chiusa senza averla corsa, segue la regola
+dell'evento, scritta nella sua pagina:
+
+- **rientro con penalità**: su quella speciale prendi il tempo del più lento che l'ha finita, più la
+  penalità dell'evento (per esempio +5:00), e resti nella classifica generale. Finché la speciale è
+  aperta quel tempo può ancora crescere;
+- **fuori dal rally**: lasci la classifica generale e compari in fondo, senza posizione.
+
 ### Avviso prima della partenza
 
 Con un tentativo armato, quando una prova inizia a caricarsi l'app la confronta con quella della
