@@ -49,6 +49,21 @@ where the file *comes from*, not what is in it. To be sure, compare the file wit
 
 Then run it as in step 2 above (and get past SmartScreen the same way, if it shows up).
 
+**Or, without the browser**
+
+Open **PowerShell** (Windows key, type `PowerShell`, Enter), paste this command and press Enter.
+It downloads the latest setup from the
+[Releases](https://github.com/agastal/acrkchallenge-Release/releases) page into your Downloads
+folder and starts it:
+
+```powershell
+$ProgressPreference='SilentlyContinue'; [Net.ServicePointManager]::SecurityProtocol='Tls12'; $r=Invoke-RestMethod https://api.github.com/repos/agastal/acrkchallenge-Release/releases/latest; $a=$r.assets | ?{$_.name -like '*-setup.exe'}; $f="$env:USERPROFILE\Downloads\$($a.name)"; Invoke-WebRequest $a.browser_download_url -OutFile $f; Start-Process $f
+```
+
+Downloaded this way, the setup skips the browser's check, and SmartScreen usually does not warn
+either. To check it before running it, drop `; Start-Process $f` from the end and compare the
+fingerprint ([below](#checking-the-download)).
+
 If the warning speaks of a **virus** or a **threat** instead (Windows Defender, e.g.
 *Trojan:Win32/...*), do not force it: tell the organiser or open an
 [issue](https://github.com/agastal/acrkchallenge-Release/issues), so that the false positive is

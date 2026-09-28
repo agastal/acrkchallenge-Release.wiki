@@ -8,7 +8,8 @@ volta dice *Già in esecuzione*.
 
 **Edge o Chrome bloccano il download.** Il setup non ha una firma digitale e lo scaricano in
 pochi: tienilo dalla lista dei download (Ctrl+J). I passaggi per i due browser sono in
-[Installazione](Installazione#se-il-browser-blocca-il-download).
+[Installazione](Installazione#se-il-browser-blocca-il-download), insieme a un comando PowerShell
+che scarica il setup senza passare dal browser.
 
 **SmartScreen blocca il setup.** Il setup non ha una firma digitale: **Ulteriori
 informazioni**, poi **Esegui comunque**. Nel dubbio confronta il file con `SHA256SUMS.txt`

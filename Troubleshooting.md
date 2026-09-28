@@ -7,7 +7,8 @@ drag the grey stopwatch onto the taskbar. Starting the app a second time says *A
 
 **Edge or Chrome blocks the download.** The setup is not code-signed and few people download
 it: keep it from the downloads list (Ctrl+J). The steps for both browsers are in
-[Installation](Installation#if-the-browser-blocks-the-download).
+[Installation](Installation#if-the-browser-blocks-the-download), with a PowerShell command that
+downloads the setup without the browser.
 
 **SmartScreen blocks the setup.** The setup is not code-signed: **More info**, then **Run
 anyway**. Compare the file with `SHA256SUMS.txt` if in doubt

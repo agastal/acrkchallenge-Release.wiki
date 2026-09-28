@@ -50,6 +50,21 @@ il setup di acrk-tray è uno di questi. Non vuol dire che contenga un virus: è 
 
 Poi eseguilo come al punto 2 sopra (e, se compare, supera SmartScreen allo stesso modo).
 
+**In alternativa, senza browser**
+
+Apri **PowerShell** (tasto Windows, scrivi `PowerShell`, Invio), incolla questo comando e premi
+Invio. Scarica l'ultima versione del setup dalla pagina
+[Releases](https://github.com/agastal/acrkchallenge-Release/releases) nella cartella Download e la
+avvia:
+
+```powershell
+$ProgressPreference='SilentlyContinue'; [Net.ServicePointManager]::SecurityProtocol='Tls12'; $r=Invoke-RestMethod https://api.github.com/repos/agastal/acrkchallenge-Release/releases/latest; $a=$r.assets | ?{$_.name -like '*-setup.exe'}; $f="$env:USERPROFILE\Downloads\$($a.name)"; Invoke-WebRequest $a.browser_download_url -OutFile $f; Start-Process $f
+```
+
+Scaricato così, il setup non passa dal controllo del browser e di solito nemmeno SmartScreen
+avvisa. Per controllarlo prima di eseguirlo, togli `; Start-Process $f` dalla fine e confronta
+l'impronta ([sotto](#verificare-il-download)).
+
 Se invece l'avviso parla di un **virus** o di una **minaccia** (Windows Defender, per esempio
 *Trojan:Win32/...*), non forzarlo: scrivi all'organizzatore o apri una
 [issue](https://github.com/agastal/acrkchallenge-Release/issues), così il falso positivo viene
