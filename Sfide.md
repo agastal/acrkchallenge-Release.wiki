@@ -29,6 +29,10 @@ Senza una sessione attiva le prove che guidi non vengono inviate. Vale lo stesso
 evento multi-prova che conta ogni prova. Armare un tentativo (sotto) avvia la registrazione da solo e
 la ferma quando il tentativo finisce; per tutto il resto la avvii tu.
 
+![Avviare e fermare una sessione dal menu dell'app](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/time-attack-it.png)
+
+---
+
 ![Finestra Sfide](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/challenges-it.png)
 
 ## La finestra

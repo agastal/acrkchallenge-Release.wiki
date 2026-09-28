@@ -29,6 +29,10 @@ Without a session on, the runs you drive are not sent. The same goes for a weekl
 event that counts every run. Arming an attempt (below) starts the recording by itself and stops it
 when the attempt ends; for everything else you start it yourself.
 
+![Starting and stopping a session from the app's menu](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/time-attack-en.png)
+
+---
+
 ![Challenges window](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/challenges-en.png)
 
 ## The window
