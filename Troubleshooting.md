@@ -40,6 +40,11 @@ often take Ctrl+Alt+F-keys): pick another one in *Settings*.
 **The screenshot is black.** The game is in exclusive full screen: switch it to borderless
 window mode.
 
+**A time or a challenge does not arrive, and you cannot tell why.** Menu → **Send diagnostics
+to the organiser...** → *Yes*. After a minute a notification gives you a code: tell it to the
+organiser. If sending fails, the zip is on your Desktop: send it yourself. What it holds is in
+[Privacy and data](Privacy-and-data#diagnostics).
+
 **Reporting a problem.** Open an [issue](https://github.com/agastal/acrkchallenge-Release/issues)
 with the app version (from the menu) and, if you can, the `events.log` of the session
 (*Open sessions folder*, the folder with the date and time of the session).

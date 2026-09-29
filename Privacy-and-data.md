@@ -53,6 +53,26 @@ In exclusive full screen the capture may come out black; borderless window mode 
 **Open sessions folder** in the menu opens it. You can delete it at any time.
 Uninstalling offers to delete both folders.
 
+## Diagnostics
+
+When a time or an attempt does not reach the site, **Send diagnostics to the organiser...** in
+the menu sends the organiser what they need to find out why. Only when you choose it, and after
+a confirmation. The zip holds:
+
+- the log (`events.log`), the results read and the telemetry of your latest sessions, with the
+  last copies of the save file and the session-screen screenshots;
+- the app's settings (`config.ini`) and the times still waiting to be sent (`outbox`, refused
+  ones included, with the reason);
+- the game's save file (`PlayerDataSaveSlot.sav`);
+- a report: versions of the app and Windows, language, time and time zone, whether the game is
+  open, the state of the connection (whether the key is there and decrypts, **never the key**),
+  the list of the files in those folders.
+
+Your Windows user folder shows as `%USERPROFILE%` in paths. Telemetry and save file come from the
+game and may contain your in-game profile name. **Only the organiser sees it**, in the site's
+console, and it is deleted after 30 days. If sending fails, the zip stays on your Desktop and you
+decide whether to send it.
+
 ## Update check
 
 Once a day, starting 20 seconds after the app starts, acrk-tray asks GitHub

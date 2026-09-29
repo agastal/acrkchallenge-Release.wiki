@@ -55,6 +55,26 @@ evita.
 **Apri la cartella delle sessioni** nel menu la apre. Puoi cancellarla quando vuoi. La
 disinstallazione propone di cancellare entrambe le cartelle.
 
+## Dati per l'assistenza
+
+Quando un tempo o un tentativo non arriva al sito, **Invia dati per l'assistenza...** nel menu
+manda all'organizzatore quello che gli serve per capire perché. Solo quando lo scegli tu, e dopo
+una conferma. Lo zip contiene:
+
+- il registro (`events.log`), i risultati letti e la telemetria delle tue ultime sessioni, con le
+  ultime copie del salvataggio e gli screenshot della schermata della sessione;
+- le impostazioni dell'app (`config.ini`) e i tempi ancora da inviare (`outbox`, compresi quelli
+  rifiutati con il motivo);
+- il salvataggio del gioco (`PlayerDataSaveSlot.sav`);
+- un rapporto: versione dell'app e di Windows, lingua, ora e fuso orario, se il gioco è aperto,
+  stato del collegamento (se la chiave c'è e si decifra, **mai la chiave**), l'elenco dei file di
+  quelle cartelle.
+
+La cartella dell'utente Windows nei percorsi compare come `%USERPROFILE%`. Telemetria e
+salvataggio vengono dal gioco e possono contenere il nome del tuo profilo di gioco. **Lo vede solo
+l'organizzatore**, nella console del sito, e viene cancellato dopo 30 giorni. Se l'invio non
+riesce, lo zip resta sul tuo Desktop e decidi tu se mandarlo.
+
 ## Controllo aggiornamenti
 
 Una volta al giorno, a partire da 20 secondi dopo l'avvio, acrk-tray chiede a GitHub

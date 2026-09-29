@@ -44,6 +44,11 @@ driver grafici prendono spesso Ctrl+Alt+tasti F): scegline un'altra nelle *Impos
 **Lo screenshot è nero.** Il gioco è a schermo intero esclusivo: passa alla modalità finestra
 senza bordi.
 
+**Un tempo o una sfida non arrivano, e non capisci perché.** Menu → **Invia dati per
+l'assistenza...** → *Sì*. Dopo un minuto una notifica ti dà un codice: comunicalo
+all'organizzatore. Se l'invio non riesce, lo zip è sul Desktop: mandalo tu. Cosa contiene è in
+[Privacy e dati](Privacy-e-dati#dati-per-lassistenza).
+
 **Segnalare un problema.** Apri una [issue](https://github.com/agastal/acrkchallenge-Release/issues)
 con la versione dell'app (dal menu) e, se puoi, l'`events.log` della sessione (*Apri la cartella
 delle sessioni*, la cartella con data e ora della sessione).
