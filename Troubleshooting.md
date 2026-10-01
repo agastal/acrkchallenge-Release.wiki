@@ -25,7 +25,7 @@ connection was never approved. Connect again and ask the organiser to approve th
 - The game writes the result 15-20 seconds after the finish: wait before closing the game or
   stopping the recording.
 - Was the app connected and recording (red dot)? Arming a challenge starts
-  the recording; the time attack needs a session started by hand (a click on the icon or the
+  the recording; the time attack needs recording times started by hand (a click on the icon or the
   shortcut), or the automatic recording in Settings.
 - Without a network, results wait in `%LOCALAPPDATA%\acrk-tray\outbox` and go out later.
 - *waiting for the stage to be added*: the organiser has to add that stage or car to the site.
@@ -47,4 +47,5 @@ organiser. If sending fails, the zip is on your Desktop: send it yourself. What 
 
 **Reporting a problem.** Open an [issue](https://github.com/agastal/acrkchallenge-Release/issues)
 with the app version (from the menu) and, if you can, the `events.log` of the session
-(*Open sessions folder*, the folder with the date and time of the session).
+(in `%TEMP%\acr-sessions`, the folder with the date and time of the session), or send the
+diagnostics from the menu.

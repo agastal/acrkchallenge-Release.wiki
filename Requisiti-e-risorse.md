@@ -45,9 +45,9 @@ e non scrive mai nei suoi file.
 Le sessioni registrate sono la telemetria dettagliata di ogni sessione, tenuta sul tuo PC per
 controllare una prova che risultasse sbagliata. **Dalla versione 0.6.2 l'app le pulisce da
 sola**: all'inizio di ogni sessione cancella quelle più vecchie di 30 giorni, poi le più vecchie
-finché il resto sta in 500 MB. Prima della 0.6.2 restano finché non le cancelli tu: **Apri la
-cartella delle sessioni** nel menu la apre, e puoi svuotarla quando vuoi (senza una sessione in
-registrazione).
+finché il resto sta in 500 MB. Prima della 0.6.2 restano finché non le cancelli tu: scrivi
+`%TEMP%\acr-sessions` nella barra degli indirizzi di Esplora file, e svuota la cartella quando
+vuoi (mentre l'app non registra).
 
 ## Rete
 

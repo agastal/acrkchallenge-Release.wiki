@@ -44,8 +44,8 @@ and it never writes into the game's files.
 The recorded sessions are the detailed telemetry of each session, kept on your PC to check a
 run that came out wrong. **From version 0.6.2 the app cleans them up by itself**: at the start of
 each session it deletes the ones older than 30 days, then the oldest until the rest fits in
-500 MB. Before 0.6.2 they stay until you delete them: **Open sessions folder** in the menu opens
-the folder, and you can empty it at any time (with no session recording).
+500 MB. Before 0.6.2 they stay until you delete them: type `%TEMP%\acr-sessions` in Explorer's address
+bar, and empty the folder at any time (while the app is not recording).
 
 ## Network
 

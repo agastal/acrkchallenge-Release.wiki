@@ -27,7 +27,7 @@ il codice.
 - Il gioco scrive il risultato 15-20 secondi dopo l'arrivo: aspetta prima di chiudere il gioco o
   fermare la registrazione.
 - L'app era collegata e in registrazione (pallino rosso)? Armare una sfida
-  avvia la registrazione; per il time attack serve una sessione avviata a mano (clic sull'icona o
+  avvia la registrazione; per il time attack serve la registrazione tempi avviata a mano (clic sull'icona o
   scorciatoia), oppure la registrazione automatica nelle Impostazioni.
 - Senza rete i risultati aspettano in `%LOCALAPPDATA%\acrk-tray\outbox` e partono dopo.
 - *in attesa che la prova sia aggiunta*: l'organizzatore deve aggiungere al sito quella prova o
@@ -50,5 +50,6 @@ all'organizzatore. Se l'invio non riesce, lo zip è sul Desktop: mandalo tu. Cos
 [Privacy e dati](Privacy-e-dati#dati-per-lassistenza).
 
 **Segnalare un problema.** Apri una [issue](https://github.com/agastal/acrkchallenge-Release/issues)
-con la versione dell'app (dal menu) e, se puoi, l'`events.log` della sessione (*Apri la cartella
-delle sessioni*, la cartella con data e ora della sessione).
+con la versione dell'app (dal menu) e, se puoi, l'`events.log` della sessione (in
+`%TEMP%\acr-sessions`, la cartella con data e ora della sessione), oppure invia i dati per
+l'assistenza dal menu.

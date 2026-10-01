@@ -39,6 +39,13 @@ check stage, car, weather and time of day.
   recording started once you are already in the stage still has the picture. Until a run is
   sent the picture stays in the app's memory and goes nowhere.
 
+When the app did not see the session screen before the stage loaded (another mode, the app
+started in the stage, the game not in front), it takes **one picture of the game window at the
+start line, before the run starts,** instead: the weather shows on the road and the windscreen. Same rules as
+above. With it, or without any picture, goes a short technical note on why the session screen was
+missing (window size, the colour where the red bar was looked for, whether the capture came out
+black), which only the organiser sees (from 0.9.0).
+
 In exclusive full screen the capture may come out black; borderless window mode avoids it.
 
 ## What stays on your PC
@@ -48,9 +55,10 @@ In exclusive full screen the capture may come out black; borderless window mode 
 | settings (driver name, language, shortcuts) | `%LOCALAPPDATA%\acrk-tray\config.ini` | no |
 | connection key, protected with Windows DPAPI (readable only by your Windows account) | `%LOCALAPPDATA%\acrk-tray\account.ini` | no: the site keeps only a fingerprint of it |
 | results waiting to be sent | `%LOCALAPPDATA%\acrk-tray\outbox` | yes, as listed above |
+| the [driver panel](Driver-panel)'s traces (your clock at every metre of your records, for the gap) | `%LOCALAPPDATA%\acrk-tray\traces` | no |
 | recorded sessions: telemetry, copies of the game's save file, screenshots, a log; deleted by the app after 30 days or beyond 500 MB (from 0.6.2) | `%TEMP%\acr-sessions` | no, apart from the results and screenshots listed above |
 
-**Open sessions folder** in the menu opens it. You can delete it at any time.
+Type `%TEMP%\acr-sessions` in Explorer's address bar to open it. You can delete it at any time.
 Uninstalling offers to delete both folders.
 
 ## Diagnostics

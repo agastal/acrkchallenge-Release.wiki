@@ -16,12 +16,13 @@
 - **Registra da solo quando il gioco è aperto**: spenta di serie. Accesa, la registrazione parte quando
   apri Assetto Corsa Rally e si ferma quando lo chiudi. Se la fermi a mano con il gioco aperto,
   riparte alla prossima apertura del gioco.
+- **Tieni il pannello pilota sopra le altre finestre**: attiva di serie; vedi [Pannello pilota](Pannello-pilota).
 - **Scorciatoie**: due tasti globali che funzionano con il gioco in primo piano.
 
 | Comando | Predefinita |
 | --- | --- |
-| Avvia sessione | Ctrl+Maiusc+F9 |
-| Ferma sessione | Ctrl+Maiusc+F10 |
+| Avvia registrazione tempi | Ctrl+Maiusc+F9 |
+| Ferma registrazione tempi | Ctrl+Maiusc+F10 |
 
 - Fai clic su un campo e premi la nuova combinazione; **Cancella** la toglie, **Predefiniti**
   ripristina entrambe. Un tasto premuto senza Ctrl o Alt diventa Ctrl+Alt+tasto.
@@ -31,7 +32,7 @@
 
 Servono di rado: con la registrazione automatica non c'è niente da avviare, e armare un
 tentativo di una sfida avvia la registrazione da solo (e la ferma quando il tentativo finisce, se
-il gioco non la tiene attiva). Una sessione avviata a mano resta attiva finché non la fermi, e
+il gioco non la tiene attiva). Una registrazione avviata a mano resta attiva finché non la fermi, e
 ogni prova al suo interno arriva al time attack.
 
 ## Suoni
@@ -41,7 +42,7 @@ intero: per questo quello che conta ha anche un suono.
 
 | Suono | Quando |
 | --- | --- |
-| due note in salita / in discesa | una sessione parte / si ferma (scorciatoia o clic sull'icona) |
+| due note in salita / in discesa | la registrazione tempi parte / si ferma (scorciatoia o clic sull'icona) |
 | un tono basso | una scorciatoia non può agire (già in registrazione, niente da fermare, manca il nome) |
 | una nota breve e acuta | un tempo è arrivato al sito |
 | tre note in salita | un tentativo di una sfida si è chiuso con un tempo valido |
@@ -56,11 +57,11 @@ con un tentativo armato o in corso apre il menu, per non ritirarlo per sbaglio.
 | Voce | Cosa fa |
 | --- | --- |
 | Scarica l'aggiornamento X.Y.Z... | solo quando esce una versione più recente: apre la sua pagina |
-| Avvia / Ferma sessione | la registrazione |
+| Avvia / Ferma registrazione tempi | registra le prove che guidi, per il time attack e per le sfide in cui conta ogni prova |
 | Collega al sito... / Collegato come ... | vedi [Collegamento al sito](Collegamento-al-sito) |
 | Sfide... | vedi [Sfide](Sfide) |
+| Pannello pilota... | apre il [pannello pilota](Pannello-pilota) per un secondo monitor |
 | Impostazioni... | questa pagina |
-| Apri la cartella delle sessioni | `%TEMP%\acr-sessions`, una cartella per sessione registrata |
 | acrk-tray X.Y.Z | la versione che hai |
 | Esci | ferma l'eventuale registrazione e chiude l'app |
 

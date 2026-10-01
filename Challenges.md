@@ -19,22 +19,22 @@ attempt in the app before driving: that is what the Challenges window is for.
 Nothing to arm and nothing to choose in the Challenges window: what counts is that acrk-tray **is
 recording** while you drive.
 
-1. Before driving, click the app's icon, or choose **Start session** from the menu (right click)
+1. Before driving, click the app's icon, or choose **Start recording times** from the menu (right click)
    or press the shortcut (Ctrl+Shift+F9 by default). The icon turns amber, then red once the game
    is found.
 2. Drive as many stages as you like: every finished stage reaches the site with its time, and your
    best on each combination of stage, car, conditions and direction goes on its board.
-3. When you are done, click the icon again, **Stop session** or Ctrl+Shift+F10, or leave it on.
+3. When you are done, click the icon again, **Stop recording times** or Ctrl+Shift+F10, or leave it on.
 
 Not to have to think about it, turn on *Record by itself while the game is open* in
 [Settings](Settings-and-shortcuts): the recording starts when you open the game and stops when
 you close it.
 
-Without a session on, the runs you drive are not sent. The same goes for a weekly or multi-stage
+Without recording times on, the runs you drive are not sent. The same goes for a weekly or multi-stage
 event that counts every run. Arming an attempt (below) starts the recording by itself and stops it
 when the attempt ends, unless the game is open and the automatic recording is on.
 
-![Starting and stopping a session from the app's menu](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/time-attack-en.png)
+![Starting and stopping recording times from the app's menu](https://raw.githubusercontent.com/agastal/acrkchallenge-Release/main/media/time-attack-en.png)
 
 ---
 

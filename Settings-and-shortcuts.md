@@ -16,12 +16,13 @@
 - **Record by itself while the game is open**: off by default. On, the recording starts when you open
   Assetto Corsa Rally and stops when you close it. Stopped by hand with the game open, it starts
   again the next time the game opens.
+- **Keep the driver panel above other windows**: on by default; see [Driver panel](Driver-panel).
 - **Shortcuts**: two global keys that work while the game is in front.
 
 | Command | Default |
 | --- | --- |
-| Start session | Ctrl+Shift+F9 |
-| Stop session | Ctrl+Shift+F10 |
+| Start recording times | Ctrl+Shift+F9 |
+| Stop recording times | Ctrl+Shift+F10 |
 
 - Click a field and press the new combination; **Clear** removes it, **Defaults** restores both.
   A key pressed without Ctrl or Alt becomes Ctrl+Alt+key.
@@ -31,7 +32,7 @@
 
 You rarely need them: with the automatic recording there is nothing to start, and arming a
 challenge attempt starts the recording by itself (and stops it when the attempt ends, unless the
-game keeps it on). A session started by hand stays on until you stop it, and every run in it
+game keeps it on). A recording started by hand stays on until you stop it, and every run in it
 reaches the time attack.
 
 ## Sounds
@@ -41,7 +42,7 @@ full screen, so what matters has a sound as well:
 
 | Sound | When |
 | --- | --- |
-| two notes going up / down | a session starts / stops (shortcut or a click on the icon) |
+| two notes going up / down | recording times starts / stops (shortcut or a click on the icon) |
 | one low tone | a shortcut cannot run (already recording, nothing to stop, no driver name) |
 | one short high note | a time reached the site |
 | three notes going up | a challenge attempt closed with a valid time |
@@ -56,11 +57,11 @@ with an attempt armed or on, it opens the menu instead, so as not to retire it b
 | Item | What it does |
 | --- | --- |
 | Download update X.Y.Z... | only when a newer version is out: opens its release page |
-| Start / Stop session | the recording |
+| Start / Stop recording times | records the runs you drive, for the time attack and the challenges where every run counts |
 | Connect to the site... / Connected as ... | see [Connecting to the site](Connecting-to-the-site) |
 | Challenges... | see [Challenges](Challenges) |
+| Driver panel... | opens the [driver panel](Driver-panel) for a second monitor |
 | Settings... | this page |
-| Open sessions folder | `%TEMP%\acr-sessions`, one folder per recorded session |
 | acrk-tray X.Y.Z | the version you have |
 | Exit | stops any recording and closes the app |
 

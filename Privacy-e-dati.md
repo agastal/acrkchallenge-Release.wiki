@@ -40,6 +40,13 @@ giorno.
   registrazione avviata quando sei già nella prova ha comunque l'immagine. Finché non viene
   inviata una prova, l'immagine resta nella memoria dell'app e non va da nessuna parte.
 
+Quando l'app non ha visto la schermata della sessione prima del caricamento (un'altra modalità,
+l'app avviata dentro la prova, il gioco non in primo piano), cattura invece **un'immagine della
+finestra di gioco sulla linea di partenza, prima del via**: il meteo si vede da strada e parabrezza. Valgono
+le stesse regole qui sopra. Con quella, o senza alcuna immagine, va una breve nota tecnica sul
+perché mancava la schermata (dimensioni della finestra, il colore dove si cerca la barra rossa, se
+la cattura è risultata nera), che vede solo l'organizzatore (dalla 0.9.0).
+
 A schermo intero esclusivo la cattura può risultare nera; la modalità finestra senza bordi lo
 evita.
 
@@ -50,9 +57,10 @@ evita.
 | impostazioni (nome pilota, lingua, scorciatoie) | `%LOCALAPPDATA%\acrk-tray\config.ini` | no |
 | chiave di collegamento, protetta con Windows DPAPI (leggibile solo dal tuo account Windows) | `%LOCALAPPDATA%\acrk-tray\account.ini` | no: il sito ne tiene solo un'impronta |
 | risultati in attesa di invio | `%LOCALAPPDATA%\acrk-tray\outbox` | sì, come elencato sopra |
+| le tracce del [pannello pilota](Pannello-pilota) (il tuo tempo metro per metro sui tuoi record, per il distacco) | `%LOCALAPPDATA%\acrk-tray\traces` | no |
 | sessioni registrate: telemetria, copie del salvataggio del gioco, screenshot, un registro; cancellate dall'app dopo 30 giorni o oltre 500 MB (dalla 0.6.2) | `%TEMP%\acr-sessions` | no, a parte risultati e screenshot elencati sopra |
 
-**Apri la cartella delle sessioni** nel menu la apre. Puoi cancellarla quando vuoi. La
+Per aprirla scrivi `%TEMP%\acr-sessions` nella barra degli indirizzi di Esplora file. Puoi cancellarla quando vuoi. La
 disinstallazione propone di cancellare entrambe le cartelle.
 
 ## Dati per l'assistenza
