@@ -33,6 +33,14 @@ il codice.
 - *in attesa che la prova sia aggiunta*: l'organizzatore deve aggiungere al sito quella prova o
   quell'auto.
 
+**"Prova non salvata dal gioco".** Ogni tanto il gioco conclude una prova ma non ne conserva il
+risultato nel salvataggio: l'app non ha niente da inviare, e te lo dice un minuto dopo l'arrivo.
+Ripeti la prova; se succede spesso, invia i dati per l'assistenza (sotto).
+
+**Non vedo l'overlay.** Compare solo con una prova caricata e la finestra del gioco sullo schermo,
+e non a schermo intero esclusivo: usa la finestra senza bordi. Di proposito non compare negli
+screenshot né nelle registrazioni.
+
 **Il tentativo è stato ritirato per prova, auto o condizioni sbagliate.** Il sito confronta la
 prova con la sfida dopo l'arrivo. Controlla prova, auto e meteo nella schermata della sessione
 del gioco prima di partire. Se ha sbagliato l'app, chiedi all'organizzatore: può restituire il

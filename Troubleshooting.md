@@ -30,6 +30,14 @@ connection was never approved. Connect again and ask the organiser to approve th
 - Without a network, results wait in `%LOCALAPPDATA%\acrk-tray\outbox` and go out later.
 - *waiting for the stage to be added*: the organiser has to add that stage or car to the site.
 
+**"Run not saved by the game".** Now and then the game finishes a run but keeps no result of
+it in its save: the app has nothing to send, and tells you so a minute after the finish. Drive the
+stage again; if it happens often, send the diagnostics (below).
+
+**I do not see the overlay.** It shows only with a stage loaded and the game's window on screen,
+and not in exclusive full screen: use borderless window mode. It is also left out of screenshots
+and recordings on purpose.
+
 **My attempt was retired for the wrong stage, car or conditions.** The site compares the run
 with the challenge after the finish. Check stage, car and weather on the game's session screen
 before driving. If the app got it wrong, ask the organiser: they can give the attempt back.

@@ -17,14 +17,15 @@
   Assetto Corsa Rally and stops when you close it. Stopped by hand with the game open, it starts
   again the next time the game opens.
 - **Keep the driver panel above other windows**: on by default; see [Driver panel](Driver-panel).
-- **Shortcuts**: two global keys that work while the game is in front.
+- **Shortcuts**: global keys that work while the game is in front.
 
 | Command | Default |
 | --- | --- |
 | Start recording times | Ctrl+Shift+F9 |
 | Stop recording times | Ctrl+Shift+F10 |
+| Place the overlay | Ctrl+Shift+F8 |
 
-- Click a field and press the new combination; **Clear** removes it, **Defaults** restores both.
+- Click a field and press the new combination; **Clear** removes it, **Defaults** restores them all.
   A key pressed without Ctrl or Alt becomes Ctrl+Alt+key.
 - The same combination for Start and Stop makes it a toggle.
 - A combination taken by another program is refused with a message. While acrk-tray runs, the
@@ -61,6 +62,8 @@ with an attempt armed or on, it opens the menu instead, so as not to retire it b
 | Connect to the site... / Connected as ... | see [Connecting to the site](Connecting-to-the-site) |
 | Challenges... | see [Challenges](Challenges) |
 | Driver panel... | opens the [driver panel](Driver-panel) for a second monitor |
+| Game overlay | turns the [overlay on the game](Driver-panel#the-overlay-on-the-game) on or off |
+| Place the overlay | only with the overlay on: makes it draggable until you fix it |
 | Settings... | this page |
 | acrk-tray X.Y.Z | the version you have |
 | Exit | stops any recording and closes the app |

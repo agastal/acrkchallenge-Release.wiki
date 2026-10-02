@@ -55,6 +55,31 @@ the next time you start the app — a panel parked on a second monitor stays the
 By default it stays **above other windows**; turn that off in
 [Settings](Settings-and-shortcuts) (*Keep the driver panel above other windows*).
 
+## The overlay on the game
+
+Menu → **Game overlay** puts a small see-through box over the game itself, with what the game's
+HUD lacks (clock, speed and gear are left to the game):
+
+- a **dot** for the recording: yellow when times are not being recorded, green when they are and
+  you are ready, red while a run is on the clock;
+- the **attempt** of the challenge (*attempt 1/2 · armed*) or the **condition** it wants;
+- the **gap to your record**, big, green or red as in the panel, with its trend over the last
+  seconds; your **record** and the **finish** time if the gap holds;
+- a bottom line when the stage you loaded is **not the challenge's**, or with what became of your
+  last run: sending, waiting to be sent (offline), sent with its place on the board, not sent and
+  why, attempt valid or retired.
+
+It shows only with a stage loaded and the game on screen, and clicks go through it to the game. It
+does not appear in screenshots, in the picture the app takes of the session screen, nor in screen
+recordings or streams. Best with the game in borderless window mode.
+
+**Placing it**: menu → **Place the overlay**, or the shortcut (Ctrl+Shift+F8 by default,
+[Settings](Settings-and-shortcuts)). Drag it where you want it, then double-click it or press the
+shortcut again to fix it. While you place it, the dot is a button that starts and stops recording
+times. The overlay remembers where you put it and whether it was on.
+
+The overlay is drawn from the same data as the panel, so the panel itself need not be open.
+
 The panel is an extra: the icon, the menu and the [Challenges](Challenges) window keep working as
 before, and it reads the same shared memory the app already uses while recording — it sends
 nothing of its own (see [Privacy and data](Privacy-and-data)).

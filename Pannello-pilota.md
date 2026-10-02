@@ -57,6 +57,31 @@ avvio dell'app — un pannello messo su un secondo monitor resta lì.
 Di serie resta **sopra le altre finestre**; lo disattivi in
 [Impostazioni](Impostazioni-e-scorciatoie) (*Tieni il pannello pilota sopra le altre finestre*).
 
+## L'overlay sul gioco
+
+Menu → **Overlay sul gioco** mette un piccolo riquadro trasparente sopra il gioco stesso, con quello
+che l'HUD del gioco non mostra (cronometro, velocità e marcia restano al gioco):
+
+- un **pallino** per la registrazione: giallo quando i tempi non vengono registrati, verde quando
+  vengono registrati e sei pronto, rosso mentre una prova è in corso;
+- il **tentativo** della sfida (*tentativo 1/2 · armato*) o la **condizione** che chiede;
+- il **distacco dal tuo record**, grande, verde o rosso come nel pannello, con la sua tendenza negli
+  ultimi secondi; il tuo **record** e il tempo d'**arrivo** se il distacco resta quello;
+- una riga in basso quando la prova caricata **non è quella della sfida**, oppure con che fine ha
+  fatto la tua ultima prova: invio in corso, in attesa di invio (offline), inviata con la posizione
+  in classifica, non inviata e perché, tentativo valido o ritirato.
+
+Compare solo con una prova caricata e il gioco sullo schermo, e i clic lo attraversano fino al
+gioco. Non compare negli screenshot, nell'immagine che l'app prende della schermata della sessione,
+né nelle registrazioni o nelle dirette dello schermo. Meglio con il gioco in finestra senza bordi.
+
+**Posizionarlo**: menu → **Posiziona l'overlay**, oppure la scorciatoia (Ctrl+Maiusc+F8 di serie,
+[Impostazioni](Impostazioni-e-scorciatoie)). Trascinalo dove vuoi, poi doppio clic o di nuovo la
+scorciatoia per fissarlo. Mentre lo posizioni, il pallino è un pulsante che avvia e ferma la
+registrazione tempi. L'overlay ricorda dove l'hai messo e se era acceso.
+
+L'overlay usa gli stessi dati del pannello, quindi il pannello non deve essere aperto.
+
 Il pannello è un extra: l'icona, il menu e la finestra [Sfide](Sfide) continuano a funzionare come
 prima, e legge la stessa memoria condivisa che l'app già usa durante la registrazione — non invia
 niente di suo (vedi [Privacy e dati](Privacy-e-dati)).

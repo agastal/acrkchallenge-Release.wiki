@@ -17,15 +17,16 @@
   apri Assetto Corsa Rally e si ferma quando lo chiudi. Se la fermi a mano con il gioco aperto,
   riparte alla prossima apertura del gioco.
 - **Tieni il pannello pilota sopra le altre finestre**: attiva di serie; vedi [Pannello pilota](Pannello-pilota).
-- **Scorciatoie**: due tasti globali che funzionano con il gioco in primo piano.
+- **Scorciatoie**: tasti globali che funzionano con il gioco in primo piano.
 
 | Comando | Predefinita |
 | --- | --- |
 | Avvia registrazione tempi | Ctrl+Maiusc+F9 |
 | Ferma registrazione tempi | Ctrl+Maiusc+F10 |
+| Posiziona l'overlay | Ctrl+Maiusc+F8 |
 
 - Fai clic su un campo e premi la nuova combinazione; **Cancella** la toglie, **Predefiniti**
-  ripristina entrambe. Un tasto premuto senza Ctrl o Alt diventa Ctrl+Alt+tasto.
+  le ripristina tutte. Un tasto premuto senza Ctrl o Alt diventa Ctrl+Alt+tasto.
 - La stessa combinazione per Avvia e Ferma la trasforma in un interruttore.
 - Una combinazione già usata da un altro programma viene rifiutata con un messaggio. Mentre
   acrk-tray è attivo, il gioco non riceve i tasti usati come scorciatoie.
@@ -61,6 +62,8 @@ con un tentativo armato o in corso apre il menu, per non ritirarlo per sbaglio.
 | Collega al sito... / Collegato come ... | vedi [Collegamento al sito](Collegamento-al-sito) |
 | Sfide... | vedi [Sfide](Sfide) |
 | Pannello pilota... | apre il [pannello pilota](Pannello-pilota) per un secondo monitor |
+| Overlay sul gioco | accende o spegne l'[overlay sul gioco](Pannello-pilota#loverlay-sul-gioco) |
+| Posiziona l'overlay | solo con l'overlay acceso: lo rende trascinabile finché non lo fissi |
 | Impostazioni... | questa pagina |
 | acrk-tray X.Y.Z | la versione che hai |
 | Esci | ferma l'eventuale registrazione e chiude l'app |
