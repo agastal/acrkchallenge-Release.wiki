@@ -86,7 +86,9 @@ decide whether to send it.
 Once a day, starting 20 seconds after the app starts, acrk-tray asks GitHub
 (`api.github.com`) for the latest release of this repository. The request carries nothing
 about you; GitHub sees it as any web request. When there is a newer version the app tells
-you, and you decide whether to install it. *Settings* can turn the check off. See [Updates](Updates).
+you. Installing it (one click in the menu, or by itself with the game closed if you turn that on)
+downloads the setup from the same GitHub release, again with nothing about you, and runs it only
+if it carries the organiser's signature. *Settings* can turn the check off. See [Updates](Updates).
 
 ## Questions
 

@@ -88,7 +88,9 @@ riesce, lo zip resta sul tuo Desktop e decidi tu se mandarlo.
 Una volta al giorno, a partire da 20 secondi dopo l'avvio, acrk-tray chiede a GitHub
 (`api.github.com`) l'ultima release di questo repository. La richiesta non contiene niente che
 ti riguardi; GitHub la vede come una qualsiasi richiesta web. Quando c'è una versione più
-recente l'app te lo dice, e decidi tu se installarla. Il controllo si spegne nelle *Impostazioni*. Vedi [Aggiornamenti](Aggiornamenti).
+recente l'app te lo dice. Installarla (un clic nel menu, o da sola a gioco chiuso se lo attivi)
+scarica il setup dalla stessa release su GitHub, anche qui senza niente che ti riguardi, e lo
+esegue solo se porta la firma dell'organizzatore. Il controllo si spegne nelle *Impostazioni*. Vedi [Aggiornamenti](Aggiornamenti).
 
 ## Domande
 

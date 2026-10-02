@@ -13,6 +13,8 @@
   The setup's *Start with Windows* option sets the same thing; change it here at any time.
 - **Check for new versions once a day**: on by default. Off, the app asks GitHub nothing (see
   [Updates](Updates)).
+  - **Install them by themselves, with the game closed**: off by default. On, a new version is
+    installed as soon as nothing is going on, with no click.
 - **Record by itself while the game is open**: off by default. On, the recording starts when you open
   Assetto Corsa Rally and stops when you close it. Stopped by hand with the game open, it starts
   again the next time the game opens.
@@ -57,7 +59,7 @@ with an attempt armed or on, it opens the menu instead, so as not to retire it b
 
 | Item | What it does |
 | --- | --- |
-| Download update X.Y.Z... | only when a newer version is out: opens its release page |
+| Install update X.Y.Z | only when a newer version is out: installs it now, see [Updates](Updates) |
 | Start / Stop recording times | records the runs you drive, for the time attack and the challenges where every run counts |
 | Connect to the site... / Connected as ... | see [Connecting to the site](Connecting-to-the-site) |
 | Challenges... | see [Challenges](Challenges) |

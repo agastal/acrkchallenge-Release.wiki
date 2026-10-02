@@ -13,6 +13,8 @@
   L'opzione *Avvia con Windows* del setup imposta la stessa cosa; qui la cambi quando vuoi.
 - **Controlla una volta al giorno se ci sono nuove versioni**: attiva di serie. Spenta, l'app
   non chiede niente a GitHub (vedi [Aggiornamenti](Aggiornamenti)).
+  - **Installale da sola, a gioco chiuso**: spenta di serie. Accesa, una nuova versione viene
+    installata appena non c'è niente in corso, senza clic.
 - **Registra da solo quando il gioco è aperto**: spenta di serie. Accesa, la registrazione parte quando
   apri Assetto Corsa Rally e si ferma quando lo chiudi. Se la fermi a mano con il gioco aperto,
   riparte alla prossima apertura del gioco.
@@ -57,7 +59,7 @@ con un tentativo armato o in corso apre il menu, per non ritirarlo per sbaglio.
 
 | Voce | Cosa fa |
 | --- | --- |
-| Scarica l'aggiornamento X.Y.Z... | solo quando esce una versione più recente: apre la sua pagina |
+| Installa l'aggiornamento X.Y.Z | solo quando esce una versione più recente: la installa subito, vedi [Aggiornamenti](Aggiornamenti) |
 | Avvia / Ferma registrazione tempi | registra le prove che guidi, per il time attack e per le sfide in cui conta ogni prova |
 | Collega al sito... / Collegato come ... | vedi [Collegamento al sito](Collegamento-al-sito) |
 | Sfide... | vedi [Sfide](Sfide) |
