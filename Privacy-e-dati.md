@@ -40,12 +40,20 @@ giorno.
   registrazione avviata quando sei già nella prova ha comunque l'immagine. Finché non viene
   inviata una prova, l'immagine resta nella memoria dell'app e non va da nessuna parte.
 
+L'app cattura anche **due piccole immagini della finestra di gioco** (800 pixel di larghezza): una
+sulla linea di partenza, prima del via, e una qualche secondo dopo ogni arrivo, mentre rallenti dopo
+il traguardo. Vanno con quella prova accanto alla schermata della sessione: mostrano quanta neve o
+acqua c'è sulla strada, e se è cambiata durante la prova, che la schermata della sessione non dice.
+Quella dopo l'arrivo non viene presa se riavvii o torni al menu subito dopo il traguardo. Valgono le
+stesse regole qui sopra (dalla 0.12.0).
+
 Quando l'app non ha visto la schermata della sessione prima del caricamento (un'altra modalità,
-l'app avviata dentro la prova, il gioco non in primo piano), cattura invece **un'immagine della
-finestra di gioco sulla linea di partenza, prima del via**: il meteo si vede da strada e parabrezza. Valgono
-le stesse regole qui sopra. Con quella, o senza alcuna immagine, va una breve nota tecnica sul
-perché mancava la schermata (dimensioni della finestra, il colore dove si cerca la barra rossa, se
-la cattura è risultata nera), che vede solo l'organizzatore (dalla 0.9.0).
+l'app avviata dentro la prova, il gioco non in primo piano), quell'immagine dopo l'arrivo la
+sostituisce, intera: la strada mostra il meteo, e l'interfaccia del gioco l'ora del giorno e il
+tempo. Con quella, o senza alcuna immagine, va una breve nota tecnica sul perché mancava la
+schermata (dimensioni della finestra, il colore dove si cerca la barra rossa, se la cattura è
+risultata nera), che vede solo l'organizzatore (la nota dalla 0.9.0; fino alla 0.11 l'immagine
+veniva presa sulla linea di partenza).
 
 A schermo intero esclusivo la cattura può risultare nera; la modalità finestra senza bordi lo
 evita.

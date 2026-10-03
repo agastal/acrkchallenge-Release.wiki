@@ -39,12 +39,19 @@ check stage, car, weather and time of day.
   recording started once you are already in the stage still has the picture. Until a run is
   sent the picture stays in the app's memory and goes nowhere.
 
+The app also takes **two small pictures of the game window** (800 pixels wide): one at the start
+line, before the run starts, and one a few seconds after each finish, while you slow down after the
+line. They go with that run beside the session screen: they show how much snow or water is on the
+road, and whether it changed during the stage, which the session screen does not say. The one after
+the finish is not taken if you restart or go back to the menu right after the line. Same rules as
+above (from 0.12.0).
+
 When the app did not see the session screen before the stage loaded (another mode, the app
-started in the stage, the game not in front), it takes **one picture of the game window at the
-start line, before the run starts,** instead: the weather shows on the road and the windscreen. Same rules as
-above. With it, or without any picture, goes a short technical note on why the session screen was
-missing (window size, the colour where the red bar was looked for, whether the capture came out
-black), which only the organiser sees (from 0.9.0).
+started in the stage, the game not in front), that picture after the finish goes in its place,
+whole: the road shows the weather, and the game's display the time of day and the time. With it,
+or without any picture, goes a short technical note on why the session screen was missing (window
+size, the colour where the red bar was looked for, whether the capture came out black), which only
+the organiser sees (the note from 0.9.0; until 0.11 the picture was taken at the start line).
 
 In exclusive full screen the capture may come out black; borderless window mode avoids it.
 

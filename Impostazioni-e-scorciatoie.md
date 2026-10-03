@@ -19,6 +19,9 @@
   apri Assetto Corsa Rally e si ferma quando lo chiudi. Se la fermi a mano con il gioco aperto,
   riparte alla prossima apertura del gioco.
 - **Tieni il pannello pilota sopra le altre finestre**: attiva di serie; vedi [Pannello pilota](Pannello-pilota).
+- **Sposta il puntatore del mouse in un angolo al via della prova**: spenta di serie. Accesa, quando parte
+  il cronometro il puntatore va nell'angolo in basso a destra dello schermo del gioco, fuori dai piedi per
+  tutta la prova (dalla 0.12.0; funziona mentre l'app registra, e non tocca un puntatore su un altro monitor).
 - **Scorciatoie**: tasti globali che funzionano con il gioco in primo piano.
 
 | Comando | Predefinita |

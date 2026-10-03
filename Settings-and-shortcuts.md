@@ -19,6 +19,9 @@
   Assetto Corsa Rally and stops when you close it. Stopped by hand with the game open, it starts
   again the next time the game opens.
 - **Keep the driver panel above other windows**: on by default; see [Driver panel](Driver-panel).
+- **Move the mouse pointer to a corner when a run starts**: off by default. On, when the clock starts
+  the pointer goes to the bottom right corner of the game's screen, out of the way for the whole stage
+  (from 0.12.0; it works while the app is recording, and leaves alone a pointer on another monitor).
 - **Shortcuts**: global keys that work while the game is in front.
 
 | Command | Default |
