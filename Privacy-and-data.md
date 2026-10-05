@@ -14,6 +14,7 @@ Nothing, until you [connect the app](Connecting-to-the-site). After that, only:
 | --- | --- | --- |
 | the driver name you choose | when connecting | the name on the leaderboards: a nickname is fine |
 | time, intermediate times, penalty, stage, car, weather, time of day, date of the run, app version | after each finished stage | the leaderboards and the challenges |
+| the time on the app's clock, stage and car as the game shows them | after a finished stage the game did not save | the organiser, who checks it before it counts |
 | screenshot of the game's session screen | when a stage loads | checking the setup of the run (below) |
 | arming, start, restart or quit of a challenge attempt | during an attempt | the rules of the challenge |
 
