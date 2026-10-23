@@ -76,8 +76,9 @@ disinstallazione propone di cancellare entrambe le cartelle.
 
 Quando un tempo o un tentativo non arriva al sito, **Invia dati per l'assistenza...** nel menu
 manda all'organizzatore quello che gli serve per capire perché. Solo quando lo scegli tu, e dopo
-una conferma. Lo zip contiene:
+una conferma, dove una casella ti lascia descrivere il problema (facoltativo). Lo zip contiene:
 
+- quello che hai scritto in quella casella, se hai scritto qualcosa (`message.txt`);
 - il registro (`events.log`), i risultati letti e la telemetria delle tue ultime sessioni, con le
   ultime copie del salvataggio e gli screenshot della schermata della sessione;
 - le impostazioni dell'app (`config.ini`) e i tempi ancora da inviare (`outbox`, compresi quelli

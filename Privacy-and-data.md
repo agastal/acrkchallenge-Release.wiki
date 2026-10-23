@@ -73,8 +73,9 @@ Uninstalling offers to delete both folders.
 
 When a time or an attempt does not reach the site, **Send diagnostics to the organiser...** in
 the menu sends the organiser what they need to find out why. Only when you choose it, and after
-a confirmation. The zip holds:
+a confirmation, where a box lets you describe the problem (optional). The zip holds:
 
+- what you wrote in that box, if anything (`message.txt`);
 - the log (`events.log`), the results read and the telemetry of your latest sessions, with the
   last copies of the save file and the session-screen screenshots;
 - the app's settings (`config.ini`) and the times still waiting to be sent (`outbox`, refused

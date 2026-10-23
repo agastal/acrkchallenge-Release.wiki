@@ -49,7 +49,7 @@ often take Ctrl+Alt+F-keys): pick another one in *Settings*.
 window mode.
 
 **A time or a challenge does not arrive, and you cannot tell why.** Menu → **Send diagnostics
-to the organiser...** → *Yes*. After a minute a notification gives you a code: tell it to the
+to the organiser...**, say in the box what went wrong (stage, car, time of day) → *Send*. After a minute a notification gives you a code: tell it to the
 organiser. If sending fails, the zip is on your Desktop: send it yourself. What it holds is in
 [Privacy and data](Privacy-and-data#diagnostics).
 
