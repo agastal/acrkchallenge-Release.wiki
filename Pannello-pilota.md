@@ -43,7 +43,9 @@ metro e confronta allo stesso punto della strada. Il riferimento si crea così:
   attack il pannello confronta con il più veloce dei tuoi riferimenti; in una sfida solo con quello
   della condizione richiesta.
 
-Le tracce restano sul tuo PC (`%LOCALAPPDATA%\acrk-tray\traces`) e non vengono inviate.
+Questi riferimenti restano sul tuo PC (`%LOCALAPPDATA%\acrk-tray\traces`). A parte, dalla 0.16.0 la
+registrazione invia la traccia di ogni prova conclusa con il suo tempo, pannello aperto o no: vedi
+[Privacy e dati](Privacy-e-dati).
 
 Il gioco non espone il meteo in tempo reale, quindi il pannello mostra la **condizione richiesta
 dalla sfida**, non il meteo intorno a te.

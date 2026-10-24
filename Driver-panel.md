@@ -41,7 +41,9 @@ and compares at the same point of the road. The reference comes about like this:
   so); the others stay a *weather unknown* reference. In the time attack the panel compares with
   the fastest of your references; in a challenge only with the one for the condition it requires.
 
-The traces stay on your PC (`%LOCALAPPDATA%\acrk-tray\traces`) and are not sent.
+These references stay on your PC (`%LOCALAPPDATA%\acrk-tray\traces`). Separately, from 0.16.0 the
+recording sends each finished run's trace with its time, panel open or not: see
+[Privacy and data](Privacy-and-data).
 
 The game does not expose the live weather, so the panel shows the **condition the challenge
 requires**, not the weather around you.

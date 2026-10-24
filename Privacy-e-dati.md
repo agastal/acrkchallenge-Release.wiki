@@ -14,6 +14,7 @@ Niente, finché non [colleghi l'app](Collegamento-al-sito). Dopo, soltanto:
 | --- | --- | --- |
 | il nome pilota che scegli | al collegamento | il nome nelle classifiche: va bene un soprannome |
 | tempo, tempi intermedi, penalità, prova, auto, meteo, ora del giorno, data della prova, versione dell'app | dopo ogni prova conclusa | le classifiche e le sfide |
+| la traccia della prova: la distanza percorsa circa quattro volte al secondo, dal via all'arrivo (nessuna posizione sulla mappa, niente sterzo, acceleratore o freno); il sito la conserva solo per il tuo miglior tempo su ogni prova, auto e condizioni | dopo ogni prova conclusa (dalla 0.16.0) | il distacco da quel tempo durante la guida, anche per altri piloti che lo sfidano |
 | il tempo del cronometro dell'app, prova e auto come le mostra il gioco | dopo una prova conclusa che il gioco non ha salvato | l'organizzatore, che la controlla prima che conti |
 | screenshot della schermata della sessione del gioco | quando si carica una prova | verificare la configurazione della prova (sotto) |
 | armamento, partenza, riavvio o uscita di un tentativo | durante un tentativo | le regole della sfida |

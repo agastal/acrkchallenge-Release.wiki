@@ -14,6 +14,7 @@ Nothing, until you [connect the app](Connecting-to-the-site). After that, only:
 | --- | --- | --- |
 | the driver name you choose | when connecting | the name on the leaderboards: a nickname is fine |
 | time, intermediate times, penalty, stage, car, weather, time of day, date of the run, app version | after each finished stage | the leaderboards and the challenges |
+| the run's trace: the distance covered about four times a second, from the start line to the finish (no position on the map, no steering, throttle or brake); the site keeps it for your best time on each stage, car and conditions only | after each finished stage (from 0.16.0) | the gap to that time while driving, also for other drivers racing against it |
 | the time on the app's clock, stage and car as the game shows them | after a finished stage the game did not save | the organiser, who checks it before it counts |
 | screenshot of the game's session screen | when a stage loads | checking the setup of the run (below) |
 | arming, start, restart or quit of a challenge attempt | during an attempt | the rules of the challenge |
