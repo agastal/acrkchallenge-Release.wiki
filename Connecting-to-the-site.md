@@ -3,20 +3,22 @@
 *[Italiano](Collegamento-al-sito)*
 
 acrk-tray sends nothing until you connect it to ACRK Challenge. The connection needs no account
-and no password: the organiser approves your PC once.
+and no password: a new driver name is approved at once, and the organiser approves a second PC
+of a name already on the site.
 
 1. Make sure your **driver name** is set (*Settings...*): it is the name the organiser sees and
    the one on the leaderboards.
 2. Right-click the app's icon and choose **Connect to the site...**.
 3. A notification shows a **code** (for example `ZC8-4HH`), and the menu reads *Waiting for
    approval (code)*. Tell the organiser the code, if they ask.
-4. When the organiser approves it, a notification says **Connected** and the menu reads
-   *Connected as &lt;name&gt;*.
+4. Once it is approved, a notification says **Connected**, the menu reads *Connected as
+   &lt;name&gt;* and a welcome page opens in your browser (with the game open, a click on the
+   notification opens it).
 
 The site then hands the app a key, once; the app keeps it protected with Windows DPAPI in
 `%LOCALAPPDATA%\acrk-tray`, and the site keeps only a fingerprint of it.
 
-- **A second PC**: connect it with the same driver name; once approved, both PCs send times for
+- **A second PC**: connect it with the same driver name; once the organiser approves it, both PCs send times for
   the same driver.
 - **Connection lost**: if the site stops accepting this PC (the organiser removed it), a
   notification says so. Choose **Connect to the site...** again.
