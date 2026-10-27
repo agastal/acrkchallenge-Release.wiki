@@ -14,6 +14,9 @@ Una weekly o un evento multi-prova può contare **ogni prova** nella finestra, o
 numero limitato di **tentativi** (uno solo, o il migliore di N). Con i tentativi limitati devi
 **armare** il tentativo nell'app prima di guidare: a questo serve la finestra Sfide.
 
+▶ **[Il video](https://youtu.be/zv3PF5JNkZ8)** mostra tutto questo in tre minuti: registrare il time attack,
+armare un tentativo, cosa lo ritira e le regole delle multi-prova.
+
 ## Time attack
 
 Niente da armare e niente da scegliere nella finestra Sfide: quello che conta è che acrk-tray **stia

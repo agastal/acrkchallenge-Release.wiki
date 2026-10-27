@@ -1,5 +1,7 @@
 **[Home](Home)**
 
+▶ **[Video](https://youtu.be/zv3PF5JNkZ8)**
+
 **English**
 - [Installation](Installation)
 - [Requirements and resources](Requirements-and-resources)

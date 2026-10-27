@@ -11,6 +11,12 @@ acrk-tray manda le tue prove di Assetto Corsa Rally ad [ACRK Challenge](https://
 > del tuo PC e non traccia niente: al sito arrivano solo il nome pilota che scegli e i dati delle
 > tue prove. [Privacy e dati](Privacy-e-dati)
 
+▶ **[Video: how to use acrk-tray](https://youtu.be/zv3PF5JNkZ8)**: installing, connecting, time attack and
+arming an attempt, in three minutes (Italian, English subtitles).
+
+▶ **[Video: come si usa acrk-tray](https://youtu.be/zv3PF5JNkZ8)**: installazione, collegamento, time attack
+e come armare un tentativo, in tre minuti.
+
 | English | Italiano |
 | --- | --- |
 | [Installation](Installation) | [Installazione](Installazione) |

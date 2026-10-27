@@ -14,6 +14,9 @@ A weekly or multi-stage event can count **every run** in the window, or give a l
 of **attempts** (one-shot, or best of N). With limited attempts you have to **arm** the
 attempt in the app before driving: that is what the Challenges window is for.
 
+▶ **[The video](https://youtu.be/zv3PF5JNkZ8)** shows all this in three minutes: recording the time attack,
+arming an attempt, what retires it and the multi-stage rules (in Italian, with English subtitles).
+
 ## Time attack
 
 Nothing to arm and nothing to choose in the Challenges window: what counts is that acrk-tray **is
