@@ -18,6 +18,7 @@ Niente, finché non [colleghi l'app](Collegamento-al-sito). Dopo, soltanto:
 | il tempo del cronometro dell'app, prova e auto come le mostra il gioco | dopo una prova conclusa che il gioco non ha salvato | l'organizzatore, che la controlla prima che conti |
 | screenshot della schermata della sessione del gioco | quando si carica una prova | verificare la configurazione della prova (sotto) |
 | armamento, partenza, riavvio o uscita di un tentativo | durante un tentativo | le regole della sfida |
+| le regole di gara del Rally Weekend (danni, usura, guasti, penalità, riavvio, Hardcore) | dopo una prova di un rally preparato dall'app (dalla 0.19.0) | verificare che siano quelle del rally |
 
 Il sito (ACRK Challenge, ospitato su Cloudflare) non registra indirizzi IP. Tempi e nomi pilota
 sono pubblici nelle classifiche.
@@ -60,6 +61,15 @@ veniva presa sulla linea di partenza).
 A schermo intero esclusivo la cattura può risultare nera; la modalità finestra senza bordi lo
 evita.
 
+## Rally preparati dall'app
+
+Dalla 0.19.0, per un rally del sito, *Prepara il rally* nella finestra [Sfide](Sfide) scrive il rally
+(prove, meteo e ora di ognuna, auto, regole di gara) nel **Rally Weekend del salvataggio del gioco**
+(`PlayerDataSaveSlot.sav`). Solo quando lo premi tu, dopo una conferma e **a gioco chiuso**: il gioco
+riscrive il salvataggio quando si chiude. Prima l'app ne tiene una copia in
+`%LOCALAPPDATA%\acrk-tray\save-backups` (le ultime 15), che puoi rimettere al suo posto a mano.
+Cambia solo il Rally Weekend: i risultati di prove libere e time attack restano come sono.
+
 ## Cosa resta sul tuo PC
 
 | Dati | Dove | Lascia il PC? |
@@ -68,6 +78,7 @@ evita.
 | chiave di collegamento, protetta con Windows DPAPI (leggibile solo dal tuo account Windows) | `%LOCALAPPDATA%\acrk-tray\account.ini` | no: il sito ne tiene solo un'impronta |
 | risultati in attesa di invio | `%LOCALAPPDATA%\acrk-tray\outbox` | sì, come elencato sopra |
 | le tracce del [pannello pilota](Pannello-pilota) (il tuo tempo metro per metro sui tuoi record, per il distacco) | `%LOCALAPPDATA%\acrk-tray\traces` | no |
+| copie del salvataggio del gioco prima di preparare un rally (le ultime 15) | `%LOCALAPPDATA%\acrk-tray\save-backups` | no |
 | sessioni registrate: telemetria, copie del salvataggio del gioco, screenshot, un registro; cancellate dall'app dopo 30 giorni o oltre 500 MB (dalla 0.6.2) | `%TEMP%\acr-sessions` | no, a parte risultati e screenshot elencati sopra |
 
 Per aprirla scrivi `%TEMP%\acr-sessions` nella barra degli indirizzi di Esplora file. Puoi cancellarla quando vuoi. La

@@ -18,6 +18,7 @@ Nothing, until you [connect the app](Connecting-to-the-site). After that, only:
 | the time on the app's clock, stage and car as the game shows them | after a finished stage the game did not save | the organiser, who checks it before it counts |
 | screenshot of the game's session screen | when a stage loads | checking the setup of the run (below) |
 | arming, start, restart or quit of a challenge attempt | during an attempt | the rules of the challenge |
+| the Rally Weekend's race rules (damage, wear, failures, penalties, restart, Hardcore) | after a stage of a rally the app prepared (from 0.19.0) | checking they are the rally's |
 
 The site (ACRK Challenge, hosted on Cloudflare) does not record IP addresses. Times and driver
 names are public on the leaderboards.
@@ -57,6 +58,15 @@ the organiser sees (the note from 0.9.0; until 0.11 the picture was taken at the
 
 In exclusive full screen the capture may come out black; borderless window mode avoids it.
 
+## Rallies prepared by the app
+
+From 0.19.0, for a rally of the site, *Prepare the rally* in the [Challenges](Challenges) window writes
+the rally (stages, weather and hour of each, car, race rules) into the **Rally Weekend of the game's save
+file** (`PlayerDataSaveSlot.sav`). Only when you press it, after a confirmation and **with the game
+closed**: the game rewrites its save when it closes. The app keeps a copy of the save first in
+`%LOCALAPPDATA%\acrk-tray\save-backups` (the latest 15), which you can put back by hand. Only the Rally
+Weekend changes: free practice and time attack results stay as they are.
+
 ## What stays on your PC
 
 | Data | Where | Leaves the PC? |
@@ -65,6 +75,7 @@ In exclusive full screen the capture may come out black; borderless window mode 
 | connection key, protected with Windows DPAPI (readable only by your Windows account) | `%LOCALAPPDATA%\acrk-tray\account.ini` | no: the site keeps only a fingerprint of it |
 | results waiting to be sent | `%LOCALAPPDATA%\acrk-tray\outbox` | yes, as listed above |
 | the [driver panel](Driver-panel)'s traces (your clock at every metre of your records, for the gap) | `%LOCALAPPDATA%\acrk-tray\traces` | no |
+| copies of the game's save file before preparing a rally (the latest 15) | `%LOCALAPPDATA%\acrk-tray\save-backups` | no |
 | recorded sessions: telemetry, copies of the game's save file, screenshots, a log; deleted by the app after 30 days or beyond 500 MB (from 0.6.2) | `%TEMP%\acr-sessions` | no, apart from the results and screenshots listed above |
 
 Type `%TEMP%\acr-sessions` in Explorer's address bar to open it. You can delete it at any time.

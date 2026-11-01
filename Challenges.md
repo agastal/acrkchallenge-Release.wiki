@@ -115,3 +115,22 @@ once you drive it, the site retires the attempt as *wrong stage*.
 The check is on the stage's name only: the direction (normal or reverse) and the car cannot be
 told apart from what the game shows, since those words are in your language. The site still
 checks all of them after the run, so look at the game's session screen before you drive.
+
+## Rally (Rally Weekend)
+
+From 0.19.0 a rally of the site is driven in the game's **Rally Weekend**, which has a weather and an
+hour for each stage, the service park and the race rules. In the *Challenges* window it has a card of
+its own (violet when it is a test) and the button **Prepare the rally**:
+
+1. close the game: the app writes into its save, and the game rewrites the save when it closes;
+2. *Prepare the rally* and confirm: the app keeps a copy of the save in
+   `%LOCALAPPDATA%\acrk-tray\save-backups`, writes stages, weather, hour, car and rules into the Rally
+   Weekend and starts recording times;
+3. open the game: **Racing > Rally > Rally Weekend > START RALLY**, pick the tyres and confirm;
+4. drive the stages in order. **Do not change weather, hour, car or rules in the menu**: the stage
+   would not count.
+
+There is nothing to arm and restarts are allowed: the **first saved result** of each stage inside the
+rally's window counts. After each stage a balloon says whether it is valid or why it does not count
+(weather, hour, car or rules other than the rally's). If the rally is already under way in the game,
+the app only tells you to carry on. A stage not driven before the close counts as a retirement.

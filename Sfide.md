@@ -119,3 +119,22 @@ Il controllo riguarda solo il nome della prova: la direzione (normale o inversa)
 distinguono da quello che mostra il gioco, perché quelle parole sono nella tua lingua. Il sito le
 controlla comunque tutte dopo la prova, quindi guarda la schermata della sessione prima di
 partire.
+
+## Rally (Rally Weekend)
+
+Dalla 0.19.0 un rally del sito si corre nel **Rally Weekend** del gioco, che ha meteo e ora per ogni
+prova, il parco assistenza e le regole di gara. Nella finestra *Sfide* ha una scheda sua (viola se è
+un test) e il pulsante **Prepara il rally**:
+
+1. chiudi il gioco: l'app scrive nel salvataggio, e il gioco lo riscrive quando si chiude;
+2. *Prepara il rally* e conferma: l'app tiene una copia del salvataggio in
+   `%LOCALAPPDATA%\acrk-tray\save-backups`, scrive prove, meteo, ora, auto e regole nel Rally Weekend
+   e avvia la registrazione dei tempi;
+3. apri il gioco: **Racing > Rally > Rally Weekend > START RALLY**, scegli le gomme e conferma;
+4. corri le prove nell'ordine. **Non cambiare meteo, ora, auto o regole nel menu**: la prova non
+   conterebbe.
+
+Non c'è niente da armare e i riavvii sono permessi: conta il **primo risultato salvato** di ogni prova
+dentro la finestra del rally. Dopo ogni prova un fumetto dice se è valida o perché non conta (meteo,
+ora, auto o regole diversi da quelli del rally). Se il rally è già in corso nel gioco, l'app ti dice
+solo di continuarlo. Una prova non corsa entro la chiusura vale come ritiro.
