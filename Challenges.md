@@ -56,6 +56,7 @@ Open it from the app's menu: **Challenges...** (it needs the app to be
 | --- | --- |
 | **Ready** | you can arm an attempt |
 | **Armed** / **Running** | your attempt is armed / you are driving it |
+| **Waiting for validation** | the game did not save your run: the organiser checks it and closes the attempt; just wait |
 | **Done** | you finished it |
 | **Retired** | the attempt ended without a valid finish |
 | **No attempts left** | all attempts used |

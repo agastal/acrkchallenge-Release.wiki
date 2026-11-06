@@ -58,6 +58,7 @@ Si apre dal menu dell'app: **Sfide...** (serve che l'app sia
 | --- | --- |
 | **Pronta** | puoi armare un tentativo |
 | **Armato** / **In corso** | il tentativo è armato / lo stai guidando |
+| **In attesa di convalida** | il gioco non ha salvato la tua prova: l'organizzatore la controlla e chiude il tentativo; basta aspettare |
 | **Fatta** | l'hai conclusa |
 | **Ritirato** | il tentativo è finito senza un arrivo valido |
 | **Tentativi finiti** | hai usato tutti i tentativi |
