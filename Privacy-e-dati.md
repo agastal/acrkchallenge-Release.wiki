@@ -65,8 +65,11 @@ evita.
 
 Dalla 0.19.0, per un rally del sito, *Prepara il rally* nella finestra [Sfide](Sfide) scrive il rally
 (prove, meteo e ora di ognuna, auto, regole di gara) nel **Rally Weekend del salvataggio del gioco**
-(`PlayerDataSaveSlot.sav`). Solo quando lo premi tu, dopo una conferma e **a gioco chiuso**: il gioco
-riscrive il salvataggio quando si chiude. Prima l'app ne tiene una copia in
+(`PlayerDataSaveSlot.sav`), dopo una conferma e **a gioco chiuso**: il gioco riscrive il salvataggio
+quando si chiude. Dalla 0.20.0 lo fa anche da sola, per il Real Rally aperto: all'avvio dell'app, alla
+chiusura del gioco e ogni 30 minuti, sempre a gioco chiuso (si spegne in Impostazioni, *Prepara da sola
+il Real Rally aperto*). Un Rally Weekend tuo in corso non viene toccato; un rally del sito già chiuso e
+ancora in corso nel gioco viene sostituito, e le sue prove non corse valgono come ritiro. Prima l'app ne tiene una copia in
 `%LOCALAPPDATA%\acrk-tray\save-backups` (le ultime 15), che puoi rimettere al suo posto a mano.
 Cambia solo il Rally Weekend: i risultati di prove libere e time attack restano come sono.
 

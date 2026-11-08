@@ -121,21 +121,59 @@ distinguono da quello che mostra il gioco, perché quelle parole sono nella tua 
 controlla comunque tutte dopo la prova, quindi guarda la schermata della sessione prima di
 partire.
 
-## Rally (Rally Weekend)
+## Real Rally
 
-Dalla 0.19.0 un rally del sito si corre nel **Rally Weekend** del gioco, che ha meteo e ora per ogni
-prova, il parco assistenza e le regole di gara. Nella finestra *Sfide* ha una scheda sua (viola se è
-un test) e il pulsante **Prepara il rally**:
+Un **Real Rally** è un rally vero, di più giorni, da correre quando vuoi durante la settimana: si guida
+nella modalità **Rally Weekend** del gioco, che ha meteo, ora e condizioni del fondo per ogni prova, i
+parchi assistenza e le regole di gara (danni, usura, guasti, penalità). La guida completa per i piloti è
+sul sito: <https://ch.acrkhotlap.workers.dev/real-rally>.
 
-1. chiudi il gioco: l'app scrive nel salvataggio, e il gioco lo riscrive quando si chiude;
-2. *Prepara il rally* e conferma: l'app tiene una copia del salvataggio in
-   `%LOCALAPPDATA%\acrk-tray\save-backups`, scrive prove, meteo, ora, auto e regole nel Rally Weekend
-   e avvia la registrazione dei tempi;
-3. apri il gioco: **Racing > Rally > Rally Weekend > START RALLY**, scegli le gomme e conferma;
-4. corri le prove nell'ordine. **Non cambiare meteo, ora, auto o regole nel menu**: la prova non
-   conterebbe.
+Serve acrk-tray **0.20.0** o successiva. Nella finestra *Sfide* il Real Rally ha una scheda sua, viola,
+con lo stato di ogni prova e il pulsante **Prepara il rally**.
 
-Non c'è niente da armare e i riavvii sono permessi: conta il **primo risultato salvato** di ogni prova
-dentro la finestra del rally. Dopo ogni prova un fumetto dice se è valida o perché non conta (meteo,
-ora, auto o regole diversi da quelli del rally). Se il rally è già in corso nel gioco, l'app ti dice
-solo di continuarlo. Una prova non corsa entro la chiusura vale come ritiro.
+### Preparato dall'app
+
+Con *Prepara da sola il Real Rally aperto* (in [Impostazioni](Impostazioni-e-scorciatoie), attiva di
+serie) non c'è niente da premere: a gioco chiuso l'app scrive il Real Rally aperto nel salvataggio del
+gioco (prove, meteo, ora, condizioni del fondo, auto, regole), dopo averne tenuto una copia in
+`%LOCALAPPDATA%\acrk-tray\save-backups`. Ci prova all'avvio, quando chiudi il gioco e ogni 30 minuti a
+gioco chiuso; un fumetto dice quando è pronto, e aprendo il gioco la registrazione dei tempi parte da
+sola. Prove libere e time attack non vengono toccati.
+
+- Un Real Rally già chiuso ancora in corso nel gioco viene sostituito da quello nuovo: le sue prove non
+  corse valgono come ritiro.
+- Un Rally Weekend tuo, in corso, non viene toccato: un fumetto ti chiede di finirlo o di ritirarti, e
+  il Real Rally viene preparato alla chiusura successiva del gioco.
+
+A mano: chiudi il gioco, *Sfide...* → la scheda del Real Rally → **Prepara il rally** → conferma.
+
+### Nel gioco
+
+1. **Racing > Rally > Rally Weekend**: trovi prove, meteo, ore e auto già impostati. **Non cambiare
+   niente nel menu** (meteo, condizioni del tracciato, ora, auto, regole): la prova non conterebbe.
+2. **START RALLY**, scegli le gomme (J) e **CONFIRM**.
+3. Corri le prove nell'ordine. Dopo l'arrivo aspetta una ventina di secondi: il gioco salva il
+   risultato, l'app lo manda e un fumetto dice se la prova è valida o perché non conta.
+4. Ai parchi assistenza ripara e cambia le gomme: danni e usura si portano fino al parco successivo.
+
+Puoi fermarti e riprendere un altro giorno, ma **solo da un parco assistenza**: esci dal gioco da lì e
+il rally resta in corso. Chiudendo il gioco in altro modo (Alt+F4, o a metà prova) il gioco riparte dalla
+prima prova: le prove già corse restano valide, rifarle non conta.
+
+### Regole
+
+- **Ogni prova al primo colpo.** Un riavvio dal menu di pausa, o il gioco chiuso a metà prova o prima
+  che il risultato sia salvato, ritira la prova (*riavvio a metà prova*). Tornare al menu a metà prova è un ritiro anche per il
+  gioco.
+- Conta il **primo risultato** di ogni prova dentro la finestra del rally; una prova già corsa, rifatta,
+  non conta (*già corsa, conta il primo risultato*).
+- Meteo, ora, condizioni del fondo, auto e regole devono essere quelli del rally: altrimenti la prova è
+  ritirata (*condizioni diverse da quelle della sfida*, *auto non ammessa*, *regole di gara cambiate nel
+  menu*).
+- Una prova non corsa entro la chiusura vale come ritiro; la classifica generale segue la regola del
+  rally sui ritiri (vedi sopra, *In un evento multi-prova*), scritta nella sua pagina.
+- Non c'è niente da armare. L'app però deve **registrare dall'inizio della prova**: con
+  *Prepara da sola* la registrazione parte all'apertura del gioco.
+- Le prove di un Real Rally arrivano **senza foto**: meteo, ora, condizioni e regole li legge l'app dal
+  salvataggio e li controlla il sito.
+

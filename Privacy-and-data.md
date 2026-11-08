@@ -62,8 +62,12 @@ In exclusive full screen the capture may come out black; borderless window mode 
 
 From 0.19.0, for a rally of the site, *Prepare the rally* in the [Challenges](Challenges) window writes
 the rally (stages, weather and hour of each, car, race rules) into the **Rally Weekend of the game's save
-file** (`PlayerDataSaveSlot.sav`). Only when you press it, after a confirmation and **with the game
-closed**: the game rewrites its save when it closes. The app keeps a copy of the save first in
+file** (`PlayerDataSaveSlot.sav`), after a confirmation and **with the game closed**: the game rewrites
+its save when it closes. From 0.20.0 the app also does it by itself for the open Real Rally: at start,
+when the game closes and every 30 minutes, always with the game closed (it can be turned off in Settings,
+*Prepare the open Real Rally by itself*). A Rally Weekend of your own in progress is left alone; a rally of
+the site that has closed and is still under way in the game is replaced, and its stages not driven count
+as retirements. The app keeps a copy of the save first in
 `%LOCALAPPDATA%\acrk-tray\save-backups` (the latest 15), which you can put back by hand. Only the Rally
 Weekend changes: free practice and time attack results stay as they are.
 

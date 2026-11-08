@@ -117,21 +117,58 @@ The check is on the stage's name only: the direction (normal or reverse) and the
 told apart from what the game shows, since those words are in your language. The site still
 checks all of them after the run, so look at the game's session screen before you drive.
 
-## Rally (Rally Weekend)
+## Real Rally
 
-From 0.19.0 a rally of the site is driven in the game's **Rally Weekend**, which has a weather and an
-hour for each stage, the service park and the race rules. In the *Challenges* window it has a card of
-its own (violet when it is a test) and the button **Prepare the rally**:
+A **Real Rally** is a real rally over several days, driven whenever you like during the week: it runs in
+the game's **Rally Weekend** mode, which has a weather, an hour and track conditions for each stage, the
+service parks and the race rules (damage, wear, failures, penalties). The full guide for drivers is on
+the site: <https://ch.acrkhotlap.workers.dev/real-rally>.
 
-1. close the game: the app writes into its save, and the game rewrites the save when it closes;
-2. *Prepare the rally* and confirm: the app keeps a copy of the save in
-   `%LOCALAPPDATA%\acrk-tray\save-backups`, writes stages, weather, hour, car and rules into the Rally
-   Weekend and starts recording times;
-3. open the game: **Racing > Rally > Rally Weekend > START RALLY**, pick the tyres and confirm;
-4. drive the stages in order. **Do not change weather, hour, car or rules in the menu**: the stage
-   would not count.
+It needs acrk-tray **0.20.0** or later. In the *Challenges* window the Real Rally has a card of its own,
+in violet, with the state of each stage and the button **Prepare the rally**.
 
-There is nothing to arm and restarts are allowed: the **first saved result** of each stage inside the
-rally's window counts. After each stage a balloon says whether it is valid or why it does not count
-(weather, hour, car or rules other than the rally's). If the rally is already under way in the game,
-the app only tells you to carry on. A stage not driven before the close counts as a retirement.
+### Prepared by the app
+
+With *Prepare the open Real Rally by itself* (in [Settings](Settings-and-shortcuts), on by default)
+there is nothing to press: with the game closed the app writes the open Real Rally into the game's save
+(stages, weather, hour, track conditions, car, rules), after keeping a copy in
+`%LOCALAPPDATA%\acrk-tray\save-backups`. It tries at start, when you close the game and every 30
+minutes with the game closed; a balloon says when it is ready, and when the game opens the recording of
+times starts by itself. Free practice and time attack results are not touched.
+
+- A Real Rally that has closed and is still under way in the game is replaced by the new one: its
+  stages not driven count as retirements.
+- A Rally Weekend of your own in progress is left alone: a balloon asks you to finish it or retire,
+  and the Real Rally is prepared the next time the game closes.
+
+By hand: close the game, *Challenges...* → the Real Rally card → **Prepare the rally** → confirm.
+
+### In the game
+
+1. **Racing > Rally > Rally Weekend**: stages, weather, hours and car are already set. **Change
+   nothing in the menu** (weather, track conditions, hour, car, rules): the stage would not count.
+2. **START RALLY**, pick the tyres (J) and **CONFIRM**.
+3. Drive the stages in order. After the finish wait about twenty seconds: the game saves the result,
+   the app sends it and a balloon says whether the stage is valid or why it does not count.
+4. At the service parks repair the car and change tyres: damage and wear carry over to the next park.
+
+You can stop and carry on another day, but **only from a service park**: quit the game from there and the
+rally stays under way. Closing the game any other way (Alt+F4, or mid-stage) makes the game start again
+from the first stage: the stages already driven stay valid, driving them again does not count.
+
+### Rules
+
+- **Every stage at the first go.** A restart from the pause menu, or the game closed mid-stage or
+  before the result is saved, retires the stage (*restart mid-stage*). Going back to the menu mid-stage is a retirement for
+  the game too.
+- The **first result** of each stage inside the rally's window counts; a stage driven again does not
+  (*already driven, the first result counts*).
+- Weather, hour, track conditions, car and rules must be the rally's: otherwise the stage is retired
+  (*conditions differ from the challenge*, *car not allowed*, *race rules changed in the menu*).
+- A stage not driven before the close counts as a retirement; the overall standing follows the rally's
+  rule for retirements (see *In a multi-stage event* above), written on its page.
+- There is nothing to arm. The app must however **record from the start of the stage**: with
+  *Prepare by itself* the recording starts when the game opens.
+- The stages of a Real Rally arrive **with no pictures**: weather, hour, conditions and rules are read
+  by the app from the save and checked by the site.
+
