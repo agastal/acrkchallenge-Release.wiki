@@ -80,10 +80,24 @@ Weekend changes: free practice and time attack results stay as they are.
 | results waiting to be sent | `%LOCALAPPDATA%\acrk-tray\outbox` | yes, as listed above |
 | the [driver panel](Driver-panel)'s traces (your clock at every metre of your records, for the gap) | `%LOCALAPPDATA%\acrk-tray\traces` | no |
 | copies of the game's save file before preparing a rally (the latest 15) | `%LOCALAPPDATA%\acrk-tray\save-backups` | no |
+| what the rally preparation did (rally names, written or why not) | `%LOCALAPPDATA%\acrk-tray\rally.log` | only with the diagnostics |
 | recorded sessions: telemetry, copies of the game's save file, screenshots, a log; deleted by the app after 30 days or beyond 500 MB (from 0.6.2) | `%TEMP%\acr-sessions` | no, apart from the results and screenshots listed above |
 
 Type `%TEMP%\acr-sessions` in Explorer's address bar to open it. You can delete it at any time.
 Uninstalling offers to delete both folders.
+
+## Community stages
+
+Only if you choose it from the menu (*Community stages...*), the app downloads from GitHub (the public
+repository [agastal/acrkchallenge-Stages](https://github.com/agastal/acrkchallenge-Stages)) the stages
+made by the organiser, checks their signature and every file's SHA-256 and copies them, with the game
+closed, into the game's folder (`acr\Content\Paks\~mods`, files `zz_acrxs_*`). Nothing about you is
+sent. The downloaded files stay in `%LOCALAPPDATA%\acrk-tray\stages`.
+
+With stages installed, when the app starts and when the game closes it asks GitHub whether new ones
+are out, and removes them from the game if Steam updated it, until those for the new version are out.
+*Uninstall* in the same window, or uninstalling the app, removes them from the game. See
+[Community stages](Community-stages).
 
 ## Diagnostics
 
@@ -94,8 +108,8 @@ a confirmation, where a box lets you describe the problem (optional). The zip ho
 - what you wrote in that box, if anything (`message.txt`);
 - the log (`events.log`), the results read and the telemetry of your latest sessions, with the
   last copies of the save file and the session-screen screenshots;
-- the app's settings (`config.ini`) and the times still waiting to be sent (`outbox`, refused
-  ones included, with the reason);
+- the app's settings (`config.ini`), what the rally preparation did (`rally.log`) and the times
+  still waiting to be sent (`outbox`, refused ones included, with the reason);
 - the game's save file (`PlayerDataSaveSlot.sav`);
 - a report: versions of the app and Windows, language, time and time zone, whether the game is
   open, the state of the connection (whether the key is there and decrypts, **never the key**),

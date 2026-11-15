@@ -19,7 +19,8 @@
   Assetto Corsa Rally and stops when you close it. Stopped by hand with the game open, it starts
   again the next time the game opens.
 - **Prepare the open Real Rally by itself, with the game closed**: on by default (from 0.20.0). It
-  writes the open Real Rally into the game's save and turns the recording on when you open the game;
+  writes the open Real Rally into the game's save and turns the recording on when you start it (START
+  RALLY) or load one of its stages;
   see [Challenges](Challenges#real-rally).
 - **Keep the driver panel above other windows**: on by default; see [Driver panel](Driver-panel).
 - **Move the mouse pointer to a corner when a run starts**: off by default. On, when the clock starts

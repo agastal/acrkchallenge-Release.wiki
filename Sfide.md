@@ -76,7 +76,10 @@ l'elenco.
 1. Seleziona una prova **Pronta** e premi **Avvia il mio tentativo** (o fai doppio clic).
 2. Conferma. L'avviso è esplicito apposta: con un solo tentativo un riavvio è un ritiro.
    Con più tentativi, un riavvio ritira questo e arma subito il successivo: la prova che parte
-   dopo il riavvio conta come quello, e una notifica lo dice.
+   dopo il riavvio conta come quello, e una notifica lo dice. Lo stesso dopo l'arrivo: se ti restano
+   tentativi e rifai la prova senza lasciare la speciale (per esempio dalla schermata dei risultati), la
+   prova che parte è il tentativo successivo, armato dall'app (dalla versione 0.21.0). Tornando al menu
+   l'app smette di aspettare: per il tentativo dopo, armalo dalla finestra.
 3. L'app arma il tentativo sul sito, avvia la registrazione se non era attiva e mostra
    *Tentativo armato: fai la prova adesso, senza riavviare*.
 4. Nel gioco carica **quella prova, con un'auto ammessa e le condizioni della sfida**, e
@@ -173,7 +176,9 @@ prima prova: le prove già corse restano valide, rifarle non conta.
 - Una prova non corsa entro la chiusura vale come ritiro; la classifica generale segue la regola del
   rally sui ritiri (vedi sopra, *In un evento multi-prova*), scritta nella sua pagina.
 - Non c'è niente da armare. L'app però deve **registrare dall'inizio della prova**: con
-  *Prepara da sola* la registrazione parte all'apertura del gioco.
+  *Prepara da sola* la registrazione parte da sola quando premi START RALLY, o quando si carica una prova
+  del rally con il Rally Weekend in corso (come quando lo riprendi dal parco assistenza). Aprire il gioco,
+  o guidare in un'altra modalità, non la accende.
 - Le prove di un Real Rally arrivano **senza foto**: meteo, ora, condizioni e regole li legge l'app dal
   salvataggio e li controlla il sito.
 

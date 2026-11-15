@@ -82,10 +82,24 @@ Cambia solo il Rally Weekend: i risultati di prove libere e time attack restano 
 | risultati in attesa di invio | `%LOCALAPPDATA%\acrk-tray\outbox` | sì, come elencato sopra |
 | le tracce del [pannello pilota](Pannello-pilota) (il tuo tempo metro per metro sui tuoi record, per il distacco) | `%LOCALAPPDATA%\acrk-tray\traces` | no |
 | copie del salvataggio del gioco prima di preparare un rally (le ultime 15) | `%LOCALAPPDATA%\acrk-tray\save-backups` | no |
+| cosa ha fatto la preparazione dei rally (nomi dei rally, scritto o perché no) | `%LOCALAPPDATA%\acrk-tray\rally.log` | solo con i dati per l'assistenza |
 | sessioni registrate: telemetria, copie del salvataggio del gioco, screenshot, un registro; cancellate dall'app dopo 30 giorni o oltre 500 MB (dalla 0.6.2) | `%TEMP%\acr-sessions` | no, a parte risultati e screenshot elencati sopra |
 
 Per aprirla scrivi `%TEMP%\acr-sessions` nella barra degli indirizzi di Esplora file. Puoi cancellarla quando vuoi. La
 disinstallazione propone di cancellare entrambe le cartelle.
+
+## Stage della community
+
+Solo se lo scegli dal menu (*Stage della community...*), l'app scarica da GitHub (il repository
+pubblico [agastal/acrkchallenge-Stages](https://github.com/agastal/acrkchallenge-Stages)) gli stage
+fatti dall'organizzatore, ne controlla la firma e lo SHA-256 di ogni file e li copia, a gioco chiuso,
+nella cartella del gioco (`acr\Content\Paks\~mods`, file `zz_acrxs_*`). Non viene inviato niente che ti
+riguardi. I file scaricati restano in `%LOCALAPPDATA%\acrk-tray\stages`.
+
+Con degli stage installati, all'avvio e alla chiusura del gioco l'app chiede a GitHub se ce ne sono di
+nuovi, e li toglie dal gioco se Steam lo ha aggiornato, finché non escono quelli per la nuova versione.
+*Disinstalla* nella stessa finestra, o la disinstallazione dell'app, li tolgono dal gioco. Vedi
+[Stage della community](Stage-della-community).
 
 ## Dati per l'assistenza
 
@@ -96,8 +110,8 @@ una conferma, dove una casella ti lascia descrivere il problema (facoltativo). L
 - quello che hai scritto in quella casella, se hai scritto qualcosa (`message.txt`);
 - il registro (`events.log`), i risultati letti e la telemetria delle tue ultime sessioni, con le
   ultime copie del salvataggio e gli screenshot della schermata della sessione;
-- le impostazioni dell'app (`config.ini`) e i tempi ancora da inviare (`outbox`, compresi quelli
-  rifiutati con il motivo);
+- le impostazioni dell'app (`config.ini`), cosa ha fatto la preparazione dei rally (`rally.log`) e i
+  tempi ancora da inviare (`outbox`, compresi quelli rifiutati con il motivo);
 - il salvataggio del gioco (`PlayerDataSaveSlot.sav`);
 - un rapporto: versione dell'app e di Windows, lingua, ora e fuso orario, se il gioco è aperto,
   stato del collegamento (se la chiave c'è e si decifra, **mai la chiave**), l'elenco dei file di

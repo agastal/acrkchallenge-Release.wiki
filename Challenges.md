@@ -73,7 +73,10 @@ The box under the list gives the rule of the selected stage. **Refresh** reloads
 1. Select a **Ready** stage and press **Start my attempt** (or double-click it).
 2. Confirm. The warning is explicit on purpose: with one attempt, a restart is a retirement.
    With more than one, a restart retires this attempt and arms the next at once: the run that
-   starts after the restart counts as that one, and a notification says so.
+   starts after the restart counts as that one, and a notification says so. The same after the
+   finish: with attempts left, driving the stage again without leaving it (from the results screen,
+   say) makes the run that starts the next attempt, armed by the app (from version 0.21.0). Going
+   back to the menu ends the wait: arm the next one from the window.
 3. The app arms the attempt on the site, starts recording if it was not on, and shows
    *Attempt armed: drive the stage now, without restarting*.
 4. In the game, load **that stage with an allowed car and the challenge's conditions**, and
@@ -168,7 +171,9 @@ from the first stage: the stages already driven stay valid, driving them again d
 - A stage not driven before the close counts as a retirement; the overall standing follows the rally's
   rule for retirements (see *In a multi-stage event* above), written on its page.
 - There is nothing to arm. The app must however **record from the start of the stage**: with
-  *Prepare by itself* the recording starts when the game opens.
+  *Prepare by itself* the recording starts by itself when you press START RALLY, or when a stage of the
+  rally loads with the Rally Weekend in progress (as when you take it up again from the service park).
+  Opening the game, or driving in another mode, does not start it.
 - The stages of a Real Rally arrive **with no pictures**: weather, hour, conditions and rules are read
   by the app from the save and checked by the site.
 

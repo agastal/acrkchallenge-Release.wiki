@@ -37,6 +37,10 @@ il codice.
 risultato nel salvataggio: l'app non ha niente da inviare, e te lo dice un minuto dopo l'arrivo.
 Ripeti la prova; se succede spesso, invia i dati per l'assistenza (sotto).
 
+**Stage della community: riquadro rosso, «c'è già un altro elenco di stage».** Hai installato
+Sando Rally o altri stage aggiunti, e il gioco ne accetta un elenco solo: come passare dall'uno
+all'altro è in [Stage della community](Stage-della-community#se-hai-già-sando-rally-o-altri-stage-aggiunti).
+
 **Non vedo l'overlay.** Compare solo con una prova caricata e la finestra del gioco sullo schermo,
 e non a schermo intero esclusivo: usa la finestra senza bordi. Di proposito non compare negli
 screenshot né nelle registrazioni.

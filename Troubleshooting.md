@@ -34,6 +34,10 @@ connection was never approved. Connect again and ask the organiser to approve th
 it in its save: the app has nothing to send, and tells you so a minute after the finish. Drive the
 stage again; if it happens often, send the diagnostics (below).
 
+**Community stages: a red notice, «another list of stages is installed».** You installed
+Sando Rally or other added stages, and the game takes one list only: how to switch from one to
+the other is in [Community stages](Community-stages#if-you-already-have-sando-rally-or-other-added-stages).
+
 **I do not see the overlay.** It shows only with a stage loaded and the game's window on screen,
 and not in exclusive full screen: use borderless window mode. It is also left out of screenshots
 and recordings on purpose.

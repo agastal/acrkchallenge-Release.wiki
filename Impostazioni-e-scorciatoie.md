@@ -19,7 +19,8 @@
   apri Assetto Corsa Rally e si ferma quando lo chiudi. Se la fermi a mano con il gioco aperto,
   riparte alla prossima apertura del gioco.
 - **Prepara da sola il Real Rally aperto, a gioco chiuso**: attiva di serie (dalla 0.20.0). Scrive nel
-  salvataggio del gioco il Real Rally aperto e accende la registrazione quando apri il gioco; vedi
+  salvataggio del gioco il Real Rally aperto e accende la registrazione quando lo inizi (START RALLY) o
+  carichi una sua prova; vedi
   [Sfide](Sfide#real-rally).
 - **Tieni il pannello pilota sopra le altre finestre**: attiva di serie; vedi [Pannello pilota](Pannello-pilota).
 - **Sposta il puntatore del mouse in un angolo al via della prova**: spenta di serie. Accesa, quando parte
