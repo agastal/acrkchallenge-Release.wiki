@@ -56,5 +56,16 @@ Sando con il suo manager.
 
 Lo stesso vale per gli stage di **ACR Extra Stages** installati da te.
 
+Anche gli **stage convertiti da WRC Generations** (*Sando Rally Stage Export Tool*) hanno un
+elenco loro, ma **non stanno in `~mods`**: il programma li mette nella cartella `Paks` del gioco,
+un livello sopra, come `pakchunk99-WrcgStages_P.pak`, `.ucas` e `.utoc`. A gioco chiuso sposta
+quei tre file fuori da
+
+`C:\Program Files (x86)\Steam\steamapps\common\Assetto Corsa Rally\acr\Content\Paks`
+
+in una tua cartella, e rimettili quando vuoi di nuovo quegli stage (gli stage della community
+saranno allora nascosti). Dalla prossima versione l'app li vede anche lei: il riquadro rosso li
+nomina, e un rally sugli stage della community non viene preparato finché li nascondono.
+
 Finché hai installati gli stage della community, Chile BioBio non è nel menu del gioco, quindi
 non puoi guidarlo nel time attack del sito.

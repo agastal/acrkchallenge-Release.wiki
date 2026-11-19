@@ -115,7 +115,9 @@ una conferma, dove una casella ti lascia descrivere il problema (facoltativo). L
 - il salvataggio del gioco (`PlayerDataSaveSlot.sav`);
 - un rapporto: versione dell'app e di Windows, lingua, ora e fuso orario, se il gioco è aperto,
   stato del collegamento (se la chiave c'è e si decifra, **mai la chiave**), l'elenco dei file di
-  quelle cartelle.
+  quelle cartelle, e dove è installato il gioco (le librerie di Steam, la cartella e la versione del
+  gioco) con i file della sua cartella `~mods` e gli [stage della community](Stage-della-community)
+  che l'app ci ha messo.
 
 La cartella dell'utente Windows nei percorsi compare come `%USERPROFILE%`. Telemetria e
 salvataggio vengono dal gioco e possono contenere il nome del tuo profilo di gioco. **Lo vede solo

@@ -113,7 +113,9 @@ a confirmation, where a box lets you describe the problem (optional). The zip ho
 - the game's save file (`PlayerDataSaveSlot.sav`);
 - a report: versions of the app and Windows, language, time and time zone, whether the game is
   open, the state of the connection (whether the key is there and decrypts, **never the key**),
-  the list of the files in those folders.
+  the list of the files in those folders, and where the game is installed (Steam's libraries, the
+  game's folder and version) with the files of its `~mods` folder and the [community stages](Community-stages)
+  the app installed there.
 
 Your Windows user folder shows as `%USERPROFILE%` in paths. Telemetry and save file come from the
 game and may contain your in-game profile name. **Only the organiser sees it**, in the site's

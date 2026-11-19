@@ -55,5 +55,16 @@ its manager.
 
 The same goes for **ACR Extra Stages** stages you installed yourself.
 
+**Stages converted from WRC Generations** (*Sando Rally Stage Export Tool*) are a list of their
+own too, but they are **not in `~mods`**: the tool puts them in the game's `Paks` folder, one level
+up, as `pakchunk99-WrcgStages_P.pak`, `.ucas` and `.utoc`. With the game closed, move those three
+files out of
+
+`C:\Program Files (x86)\Steam\steamapps\common\Assetto Corsa Rally\acr\Content\Paks`
+
+into a folder of yours, and put them back when you want those stages again (the community stages
+are then hidden). From the next version the app sees them too: the red notice names them, and a
+rally on the community stages is not prepared while they hide them.
+
 While the community stages are installed, Chile BioBio is not in the game's menu, so you cannot
 drive it for the site's time attack.
