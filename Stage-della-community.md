@@ -2,22 +2,30 @@
 
 *[English](Community-stages)*
 
-Oltre agli stage del gioco, ACRK Challenge ha stage suoi: i primi sono gli 8 della **Sardegna**
-(Monte Lerno, Argentiera, Aggius, Capo Caccia, ognuno nei due sensi). acrk-tray li scarica e li
-installa nel gioco, e li toglie quando vuoi.
+Oltre agli stage del gioco, ACRK Challenge ha stage suoi, divisi per località: **Sardegna**
+(8 stage: Monte Lerno, Argentiera, Aggius, Capo Caccia, ognuno nei due sensi) e **Sanremo**
+(9 stage: Colle Langan, Monte Ceppo, Apricale - Bajardo, San Romolo - Perinaldo, Vignai, Passo
+del Turchino e tre Sprint). acrk-tray li scarica e li installa nel gioco, e li toglie quando vuoi,
+una località alla volta.
 
 ## Installarli
 
 1. Chiudi il gioco.
-2. Menu dell'app → **Stage della community...**: la finestra elenca gli stage, quanto c'è da
-   scaricare (circa 1,6 GB) e quanto spazio occupano nel gioco (circa 3,7 GB).
-3. **Installa**. L'app scarica i file, ne controlla l'integrità e li copia nella cartella `~mods`
-   del gioco. Se chiudi l'app a metà, il download riprende da dove era rimasto.
-4. Apri il gioco: gli stage sono nel menu, sotto la località **Sardegna**.
+2. Menu dell'app → **Stage della community...**: una scheda per località, con i suoi stage, i
+   chilometri, il fondo e quanto c'è da scaricare (tutte: circa 3,2 GB da scaricare, 7,5 GB nel
+   gioco).
+3. Spunta le località che vuoi e premi **Applica**. L'app scarica quello che manca, ne controlla
+   l'integrità e lo copia nella cartella `~mods` del gioco; una località senza spunta viene tolta.
+   Se chiudi l'app a metà, il download riprende da dove era rimasto.
+4. Apri il gioco: gli stage sono nel menu, sotto la loro località.
+
+Puoi cambiare le spunte quando vuoi, per esempio solo la località del Real Rally della settimana,
+per risparmiare spazio. Quando esce una release nuova degli stage, tutte le località partono
+spuntate: togli la spunta a quelle che non vuoi prima di **Applica**.
 
 Gli stage sono fatti per una versione precisa del gioco. Quando Steam aggiorna Assetto Corsa
 Rally, l'app li spegne da sola (uno stage vecchio può mandare in errore il gioco) e te lo dice;
-quando esce la loro versione nuova, **Aggiorna** scarica solo quello che è cambiato.
+quando esce la loro versione nuova, **Applica** scarica solo quello che è cambiato.
 
 Un Real Rally sugli stage della community si prepara solo con gli stage installati:
 **Prepara il rally** te lo dice prima di scrivere il calendario.
@@ -33,7 +41,7 @@ ti chiede se togliere gli stage.
 Il gioco accetta **un solo elenco di stage aggiunti**: chi aggiunge stage sostituisce l'intero
 elenco del gioco. Sando Rally (Chile BioBio) ha il suo, gli stage della community hanno il loro,
 e insieme non possono stare. Finché c'è l'altro elenco, la finestra **Stage della community...**
-mostra un riquadro rosso con i nomi dei file e la cartella, e **Installa** resta spento.
+mostra un riquadro rosso con i nomi dei file e la cartella, e **Applica** resta spento.
 
 Per passare agli stage della community:
 
@@ -49,7 +57,7 @@ Per passare agli stage della community:
 
    `C:\Program Files (x86)\Steam\steamapps\common\Assetto Corsa Rally\acr\Content\Paks\~mods`
 
-3. Riapri **Stage della community...**: il riquadro rosso è sparito, fai clic su **Installa**.
+3. Riapri **Stage della community...**: il riquadro rosso è sparito, fai clic su **Applica**.
 
 Per tornare a Sando: **Disinstalla** nella finestra degli stage della community, poi reinstalla
 Sando con il suo manager.
