@@ -86,6 +86,19 @@ Weekend changes: free practice and time attack results stay as they are.
 Type `%TEMP%\acr-sessions` in Explorer's address bar to open it. You can delete it at any time.
 Uninstalling offers to delete both folders.
 
+## Public profile on the site
+
+From 0.23.0. **Off by default.** Only if you turn it on in [Settings](Settings-and-shortcuts) (*Public profile on
+the site*), the site shows everyone a page with the numbers of your runs: km driven and grade, runs, favourite stages
+and cars, consistency (the average against the best), records and places in the challenges and Real Rallies. On the
+boards your name leads to that page, with your grade's badge. They are worked out from what the site already has: the
+app only sends the choice, on or off.
+
+Turn it off whenever you like and the page stops being visible at once; times and places stay on the boards as always,
+as for anyone who never turned it on. If you change it while the app is offline, the choice goes at the first
+connection. *My profile* in the menu opens your page with a personal link valid for 24 hours, which shows it to you
+even while it is private.
+
 ## Community stages
 
 Only if you choose it from the menu (*Community stages...*), the app downloads from GitHub (the public

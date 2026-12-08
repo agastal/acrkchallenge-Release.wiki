@@ -26,6 +26,9 @@
 - **Sposta il puntatore del mouse in un angolo al via della prova**: spenta di serie. Accesa, quando parte
   il cronometro il puntatore va nell'angolo in basso a destra dello schermo del gioco, fuori dai piedi per
   tutta la prova (dalla 0.12.0; funziona mentre l'app registra, e non tocca un puntatore su un altro monitor).
+- **Profilo pubblico sul sito**: spenta di serie (dalla 0.23.0). Accesa, il sito mostra a tutti la pagina con i tuoi
+  numeri (km e grado, prove, preferiti, record, piazzamenti) e nelle classifiche il tuo nome porta lì; vedi
+  [Privacy e dati](Privacy-e-dati#profilo-pubblico-sul-sito). *Il mio profilo* nel menu la apre comunque per te.
 - **Scorciatoie**: tasti globali che funzionano con il gioco in primo piano.
 
 | Comando | Predefinita |

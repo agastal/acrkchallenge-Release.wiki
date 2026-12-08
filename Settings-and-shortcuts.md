@@ -26,6 +26,9 @@
 - **Move the mouse pointer to a corner when a run starts**: off by default. On, when the clock starts
   the pointer goes to the bottom right corner of the game's screen, out of the way for the whole stage
   (from 0.12.0; it works while the app is recording, and leaves alone a pointer on another monitor).
+- **Public profile on the site**: off by default (from 0.23.0). On, the site shows everyone the page with your
+  numbers (km and grade, runs, favourites, records, places) and on the boards your name leads there; see
+  [Privacy and data](Privacy-and-data#public-profile-on-the-site). *My profile* in the menu opens it for you anyway.
 - **Shortcuts**: global keys that work while the game is in front.
 
 | Command | Default |

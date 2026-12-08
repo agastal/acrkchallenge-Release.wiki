@@ -88,6 +88,19 @@ Cambia solo il Rally Weekend: i risultati di prove libere e time attack restano 
 Per aprirla scrivi `%TEMP%\acr-sessions` nella barra degli indirizzi di Esplora file. Puoi cancellarla quando vuoi. La
 disinstallazione propone di cancellare entrambe le cartelle.
 
+## Profilo pubblico sul sito
+
+Dalla 0.23.0. **Spento per default.** Solo se lo attivi tu in [Impostazioni](Impostazioni-e-scorciatoie)
+(*Profilo pubblico sul sito*), il sito mostra a tutti una pagina con i numeri delle tue prove: km guidati e grado,
+prove, stage e auto preferiti, costanza (la media contro il migliore), record e piazzamenti nelle sfide e nei Real
+Rally. Nelle classifiche il tuo nome porta a quella pagina, con il badge del grado. Sono calcolati da quello che il
+sito ha già: l'app manda solo la scelta, acceso o spento.
+
+Lo spegni quando vuoi, e la pagina smette subito di essere visibile; tempi e piazzamenti restano nelle classifiche come
+sempre, come per chi non l'ha mai acceso. Se lo cambi con l'app offline, la scelta parte al primo collegamento.
+*Il mio profilo* nel menu apre la tua pagina con un link personale valido 24 ore, che la mostra a te anche quando è
+privata.
+
 ## Stage della community
 
 Solo se lo scegli dal menu (*Stage della community...*), l'app scarica da GitHub (il repository
