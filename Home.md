@@ -24,6 +24,7 @@ e come armare un tentativo, in tre minuti.
 | [Connecting to the site](Connecting-to-the-site) | [Collegamento al sito](Collegamento-al-sito) |
 | [Challenges](Challenges) | [Sfide](Sfide) |
 | [Community stages](Community-stages) | [Stage della community](Stage-della-community) |
+| [Driver profile](Driver-profile) | [Profilo pilota](Profilo-pilota) |
 | [Settings and shortcuts](Settings-and-shortcuts) | [Impostazioni e scorciatoie](Impostazioni-e-scorciatoie) |
 | [Privacy and data](Privacy-and-data) | [Privacy e dati](Privacy-e-dati) |
 | [Updates](Updates) | [Aggiornamenti](Aggiornamenti) |

@@ -99,7 +99,7 @@ sito ha già: l'app manda solo la scelta, acceso o spento.
 Lo spegni quando vuoi, e la pagina smette subito di essere visibile; tempi e piazzamenti restano nelle classifiche come
 sempre, come per chi non l'ha mai acceso. Se lo cambi con l'app offline, la scelta parte al primo collegamento.
 *Il mio profilo* nel menu apre la tua pagina con un link personale valido 24 ore, che la mostra a te anche quando è
-privata.
+privata. Come si calcolano i numeri: [Profilo pilota](Profilo-pilota).
 
 ## Stage della community
 

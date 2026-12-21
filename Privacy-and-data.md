@@ -97,7 +97,7 @@ app only sends the choice, on or off.
 Turn it off whenever you like and the page stops being visible at once; times and places stay on the boards as always,
 as for anyone who never turned it on. If you change it while the app is offline, the choice goes at the first
 connection. *My profile* in the menu opens your page with a personal link valid for 24 hours, which shows it to you
-even while it is private.
+even while it is private. How the numbers are worked out: [Driver profile](Driver-profile).
 
 ## Community stages
 
